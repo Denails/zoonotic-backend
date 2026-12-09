@@ -1,0 +1,12 @@
+# Python 3.10 or newer. Install in a virtual environment:
+#   python -m venv .venv
+#   .venv\Scripts\activate          (Windows)   |   source .venv/bin/activate   (Ubuntu)
+#   pip install -r requirements.txt
+numpy>=1.26
+pandas>=2.1
+scikit-learn>=1.4
+xgboost>=2.0
+shap>=0.45
+PyMySQL[rsa]>=1.1    # rsa: sign-in to MySQL 8 (caching_sha2_password)
+tzdata>=2024.1      # time zones on Windows
+pytest>=8.0

@@ -1,0 +1,2264 @@
+barangay,year,month,disease,cases,cat3_cases
+Apopong,2023,1,Rabies,13,5
+Baluan,2023,1,Rabies,4,2
+Batomelong,2023,1,Rabies,2,1
+Buayan,2023,1,Rabies,4,1
+Bula,2023,1,Rabies,30,10
+Calumpang,2023,1,Rabies,17,5
+City Heights,2023,1,Rabies,7,2
+Conel,2023,1,Rabies,8,4
+Dadiangas East,2023,1,Rabies,4,1
+Dadiangas North,2023,1,Rabies,2,1
+Dadiangas South,2023,1,Rabies,1,0
+Dadiangas West,2023,1,Rabies,6,2
+Fatima,2023,1,Rabies,18,6
+Katangawan,2023,1,Rabies,2,1
+Labanggal,2023,1,Rabies,27,10
+Lagao,2023,1,Rabies,52,21
+Ligaya,2023,1,Rabies,2,1
+Mabuhay,2023,1,Rabies,14,5
+Olympog,2023,1,Rabies,1,0
+Brgy. San Isidro,2023,1,Rabies,44,16
+San Jose,2023,1,Rabies,10,3
+Siguel,2023,1,Rabies,3,1
+Sinawal,2023,1,Rabies,1,0
+Tambler,2023,1,Rabies,7,3
+Tinagacan,2023,1,Rabies,4,1
+Upper Labay,2023,1,Rabies,1,0
+Apopong,2023,2,Rabies,13,5
+Baluan,2023,2,Rabies,4,2
+Batomelong,2023,2,Rabies,1,0
+Buayan,2023,2,Rabies,-3,
+Bula,2023,2,Rabies,18,5
+Calumpang,2023,2,Rabies,27,10
+City Heights,2023,2,Rabies,12,5
+Conel,2023,2,Rabies,5,2
+Dadiangas East,2023,2,Rabies,3,1
+Dadiangas North,2023,2,Rabies,4,2
+Dadiangas South,2023,2,Rabies,2,1
+Dadiangas West,2023,2,Rabies,11,4
+Fatima,2023,2,Rabies,29,7
+Katangawan,2023,2,Rabies,,
+Labangal,2023,2,Rabies,33,9
+Lagao,2023,2,Rabies,26,11
+Ligaya,2023,2,Rabies,2,1
+Mabuhay,2023,2,Rabies,10,4
+Olympog,2023,2,Rabies,1,0
+San Isidro,2023,2,Rabies,42,16
+San Jose,2023,2,Rabies,6,2
+Siguel,2023,2,Rabies,3,1
+Sinawal,2023,2,Rabies,4,2
+Tambler,2023,13,Rabies,11,3
+Tinagacan,2023,2,Rabies,8,4
+Upper Labay,2023,2,Rabies,1,0
+Apopong,2023,3,Rabies,35,13
+Baluan,2023,3,Rabies,5,2
+Batomelong,2023,3,Rabies,2,1
+Buayan,2023,3,Rabies,10,3
+Bula,2023,3,Rabies,30,15
+Calumpang,2023,3,Rabies,32,11
+City Heights,2023,3,Rabies,10,2
+Conel,2023,3,Rabies,6,11
+Dadiangas East,2023,3,Rabies,5,3
+Dadiangas North,2023,3,Rabies,3,1
+Dadiangas South,2023,3,Rabies,4,1
+Dadiangas West,2023,3,Rabies,6,2
+Fatima,2023,3,Rabies,55,23
+Katangawan,2023,3,Rabies,21,9
+Labangal,2023,3,Rabies,19,5
+Lagao,2023,3,Rabies,43,23
+Ligaya,2023,3,Rabies,3,1
+Mabuhay,2023,3,Dengue,14,5
+Olympog,2023,3,Rabies,0,0
+San Isidro,2023,3,Rabies,51,24
+San Jose,2023,3,Rabies,9,3
+Siguel,2023,3,Rabies,6,2
+Sinawal,2023,3,Rabies,2,1
+Tambler,2023,3,Rabies,14,6
+Tinagacan,2023,3,Rabies,7,4
+Upper Labay,2023,3,Rabies,2,1
+Apopong,2023,4,Rabies,34,15
+Baluan,2023,4,Rabies,7,2
+Baluan,2023,4,Rabies,7,2
+Batomelong,2023,4,Rabies,3,1
+Buayan,2023,4,Rabies,15,7
+Bula,2023,4,Rabies,31,14
+Calumpang,2023,4,Rabies,69,28
+City Heights,2023,4,Rabies,15,6
+Conel,2023,4,Rabies,7,3
+Dadiangas East,2023,4,Rabies,1,0
+Dadiangas North,2023,4,Rabies,1,0
+Dadiangas South,2023,4,Rabies,3,1
+Dadiangas West,2023,4,Rabies,3,1
+Fatima,2023,4,Rabies,57,25
+Katangawan,2023,4,Rabies,6,2
+Labangal,2023,4,Rabies,41,16
+Lagao,2023,4,Rabies,41,16
+Ligaya,2023,4,Rabies,3,1
+Mabuhay,2023,4,Rabies,15,6
+Olympog,2023,4,Rabies,5,3
+San Isidro,2023,4,Rabies,43,17
+San Jose,2023,4,Rabies,8,3
+Poblacion,2023,4,Rabies,6,2
+Sinawal,2023,4,Rabies,6,2
+Tambler,2023,4,Rabies,21,9
+Tinagacan,2023,4,Rabies,5,1
+Upper Labay,2023,4,Rabies,1,0
+Apopong,2023,5,Rabies,22,9
+Baluan,2023,5,Rabies,5,2
+Batomelong,2023,5,Rabies,2,1
+Buayan,2023,5,Rabies,12,5
+Bula,2023,5,Rabies,24,8
+Calumpang,2023,5,Rabies,12.5,13
+City Heights,2023,5,Rabies,11,3
+Conel,2023,5,Rabies,8,3
+Dadiangas East,2023,5,Rabies,5,2
+Dadiangas North,2023,5,Rabies,1,0
+Dadiangas South,2023,5,Rabies,10,4
+Dadiangas West,2023,5,Rabies,10,5
+Fatima,2023,5,Rabies,40,11
+Katangawan,2023,5,Rabies,8,3
+Labangal,2023,5,Rabies,48,18
+Lagao,2023,5,Rabies,37,11
+Ligaya,2023,5,Rabies,3,1
+Mabuhay,2023,5,Rabies,23,6
+Olympog,2023,5,Rabies,4,2
+San Isidro,2023,5,Rabies,58,25
+San Jose,2023,5,Rabies,48,23
+Siguel,2023,5,Rabies,4,2
+Sinawal,2023,5,Rabies,4,2
+Tambler,2023,5,Rabies,20,8
+Tinagacan,2023,5,Rabies,1,0
+Upper Labay,2023,5,Rabies,3,1
+Apopong,2023,6,Rabies,23,9
+Baluan,2023,6,Rabies,3,1
+Batomelong,2023,6,Rabies,2,1
+Buayan,2023,6,Rabies,8,2
+Bula,2023,6,Rabies,34,15
+Calumpang,2023,6,Rabies,50,20
+City Heights,2023,6,Rabies,20,10
+Conel,2023,6,Rabies,12,4
+Dadiangas East,2023,6,Rabies,5,2
+Dadiangas North,2023,6,Rabies,4,2
+Dadiangas South,2023,6,Rabies,7,3
+Dadiangas West,2023,6,Rabies,9,4
+Fatima,2023,6,Rabies,54,18
+Katangawan,2023,6,Rabies,8,3
+Labangal,2023,6,Rabies,61,24
+Lagao,2023,6,Rabies,159,85
+Ligaya,2023,6,Rabies,3,1
+Mabuhay,2023,6,Rabies,16,6
+Olympog,2023,6,Rabies,3,1
+San Isidro,2023,6,Rabies,30,14
+San Jose,2023,6,Rabies,20,9
+Siguel,2023,6,Rabies,3,1
+Sinawal,2023,6,Rabies,2,1
+Tambler,2023,6,Rabies,14,5
+Tinagacan,2023,6,Rabies,3,1
+Upper Labay,2023,6,Rabies,0,0
+Apopong,2023,7,Rabies,15,5
+Baluan,2023,7,Rabies,3,1
+Batomelong,2023,7,Rabies,2,1
+Buayan,2023,7,Rabies,7,3
+Bula,2023,7,Rabies,20,7
+Calumpang,2023,7,Rabies,59,24
+City Heights,2023,7,Rabies,31,14
+Conel,2023,7,Rabies,9,4
+Dadiangas East,2023,7,Rabies,6,3
+Dadiangas North,2023,7,Rabies,7,3
+Dadiangas South,2023,7,Rabies,3,1
+Dadiangas West,2023,7,Rabies,8,3
+Fatima,2023,7,Rabies,30,13
+Katangawan,2023,7,Rabies,8,3
+Labangal,2023,7,Rabies,52,20
+Lagao,2023,7,Rabies,54,21
+Ligaya,2023,7,Rabies,2,1
+Mabuhay,2023,7,Rabies,68,43
+Olympog,2023,7,Rabies,1,0
+San Isidro,2023,7,Rabies,53,20
+San Jose,2023,7,Rabies,12,5
+Siguel,2023,7,Rabies,16,9
+Sinawal,2023,7,Rabies,4,2
+Tambler,2023,7,Rabies,14,6
+Tinagacan,2023,7,Rabies,4,1
+Upper Labay,2023,7,Rabies,0,0
+Apopong,2023,8,Rabies,18,5
+Baluan,2023,8,Rabies,3,1
+Batomelong,2023,8,Rabies,3,1
+Buayan,2023,8,Rabies,11,5
+Bula,2023,8,Rabies,22,11
+Calumpang,2023,8,Rabies,77,39
+City Heights,2023,8,Rabies,22,10
+Conel,2023,8,Rabies,13,5
+Dadiangas East,2023,8,Rabies,4,2
+Dadiangas North,2023,8,Rabies,6,3
+Dadiangas South,2023,8,Rabies,5,2
+Dadiangas West,2023,8,Rabies,7,3
+Fatima,2023,8,Rabies,33,11
+Katangawan,2023,8,Rabies,8,3
+Labangal,2023,8,Rabies,66,27
+Lagao,2023,8,Rabies,47,20
+Ligaya,2023,8,Rabies,5,2
+Mabuhay,2023,8,Rabies,32,16
+Olympog,2023,8,Rabies,2,1
+San Isidro,2023,8,Rabies,50,25
+San Jose,2023,8,Rabies,10,4
+Siguel,2023,8,Rabies,11,4
+Sinawal,2023,8,Rabies,2,1
+Tambler,2023,8,Rabies,15,4
+Tinagacan,2023,8,Rabies,3,1
+Upper Labay,2023,8,Rabies,3,2
+Apopong,2023,9,Rabies,18,6
+Baluan,2023,9,Rabies,4,2
+Batomelong,2023,9,Rabies,1,0
+Buayan,2023,9,Rabies,7,2
+Bula,2023,9,Rabies,24,10
+Calumpang,2023,9,Rabies,66,28
+City Heights,2023,9,Rabies,28,12
+Conel,2023,9,Rabies,12,5
+Dadiangas East,2023,9,Rabies,5,3
+Dadiangas North,2023,9,Rabies,4,2
+Dadiangas South,2023,9,Rabies,24,17
+Dadiangas West,2023,9,Rabies,26,13
+Fatima,2023,9,Rabies,36,12
+Katangawan,2023,9,Rabies,11,4
+Labangal,2023,9,Rabies,67,26
+Lagao,2023,9,Rabies,38,19
+Ligaya,2023,9,Rabies,4,2
+Mabuhay,2023,9,Rabies,22,9
+Olympog,2023,9,Rabies,7,4
+San Isidro,2023,9,Rabies,44,17
+San Jose,2023,9,Rabies,16,7
+Siguel,2023,9,Rabies,9,4
+Sinawal,2023,9,Rabies,7,2
+Tambler,2023,9,Rabies,13,5
+Tinagacan,2023,9,Rabies,4,1
+Upper Labay,2023,9,Rabies,2,1
+Apopong,2023,10,Rabies,16,7
+Baluan,2023,10,Rabies,5,2
+Batomelong,2023,10,Rabies,2,1
+Buayan,2023,10,Rabies,5,2
+Bula,2023,10,Rabies,24,12
+Calumpang,2023,10,Rabies,72,38
+City Heights,2023,10,Rabies,22,13
+Conel,2023,10,Rabies,11,5
+Dadiangas East,2023,10,Rabies,8,4
+Dadiangas North,2023,10,Rabies,4,2
+Dadiangas South,2023,10,Rabies,16,8
+Dadiangas West,2023,10,Rabies,24,12
+Fatima,2023,10,Rabies,33,11
+Katangawan,2023,10,Rabies,15,8
+Labangal,2023,10,Rabies,74,33
+Lagao,2023,10,Rabies,42,19
+Ligaya,2023,10,Rabies,4,2
+Mabuhay,2023,10,Rabies,29,12
+Olympog,2023,10,Rabies,11,7
+San Isidro,2023,10,Rabies,32,11
+San Jose,2023,10,Rabies,24,11
+Siguel,2023,10,Rabies,7,3
+Sinawal,2023,10,Rabies,8,3
+Tambler,2023,10,Rabies,20,9
+Tinagacan,2023,10,Rabies,3,1
+Upper Labay,2023,10,Rabies,3,1
+Apopong,2023,11,Rabies,46,20
+Baluan,2023,11,Rabies,7,4
+Batomelong,2023,11,Rabies,5,3
+Buayan,2023,11,Rabies,8,2
+Bula,2023,11,Rabies,45,17
+Calumpang,2023,11,Rabies,123,60
+City Heights,2023,11,Rabies,25,11
+Conel,2023,11,Rabies,7,3
+Dadiangas East,2023,11,Rabies,12,7
+Dadiangas North,2023,11,Rabies,0,0
+Dadiangas South,2023,11,Rabies,11,6
+Dadiangas West,2023,11,Rabies,28,15
+Fatima,2023,11,Rabies,30,9
+Katangawan,2023,11,Rabies,20,10
+Labangal,2023,11,Rabies,38,17
+Lagao,2023,11,Rabies,40,14
+Ligaya,2023,11,Rabies,2,1
+Mabuhay,2023,11,Rabies,22,9
+Olympog,2023,11,Rabies,10,6
+San Isidro,2023,11,Rabies,31,12
+San Jose,2023,11,Rabies,14,5
+Siguel,2023,11,Rabies,4,1
+Sinawal,2023,11,Rabies,3,1
+Tambler,2023,11,Rabies,15,7
+Tinagacan,2023,11,Rabies,1,0
+Upper Labay,2023,11,Rabies,4,2
+Apopong,2023,12,Rabies,21,9
+Baluan,2023,12,Rabies,1,0
+Batomelong,2023,12,Rabies,1,0
+Buayan,2023,12,Rabies,5,1
+Bula,2023,12,Rabies,27,11
+Calumpang,2023,12,Rabies,74,40
+City Heights,2023,12,Rabies,16,7
+Conel,2023,12,Rabies,10,4
+Dadiangas East,2023,12,Rabies,5,2
+Dadiangas North,2023,12,Rabies,4,2
+Dadiangas South,2023,12,Rabies,10,4
+Dadiangas West,2023,12,Rabies,17,10
+Fatima,2023,12,Rabies,20,4
+Katangawan,2023,12,Rabies,14,6
+Labangal,2023,12,Rabies,45,18
+Lagao,2023,12,Rabies,53,22
+Ligaya,2023,12,Rabies,3,1
+Mabuhay,2023,12,Rabies,22,8
+Olympog,2023,12,Rabies,2,1
+San Isidro,2023,12,Rabies,30,10
+San Jose,2023,12,Rabies,14,6
+Siguel,2023,12,Rabies,12,4
+Sinawal,2023,12,Rabies,3,1
+Tambler,2023,12,Rabies,24,10
+Tinagacan,2023,12,Rabies,3,1
+Upper Labay,2023,12,Rabies,3,2
+Apopong,2024,1,Rabies,34,13
+Baluan,2024,1,Rabies,4,1
+Batomelong,2024,1,Rabies,2,1
+Buayan,2024,1,Rabies,7,3
+Bula,2024,1,Rabies,37,13
+Calumpang,2024,1,Rabies,85,38
+City Heights,2024,1,Rabies,170,97
+Conel,2024,1,Rabies,17,6
+Dadiangas East,2024,1,Rabies,10,5
+Dadiangas North,2024,1,Rabies,8,4
+Dadiangas South,2024,1,Rabies,13,5
+Dadiangas West,2024,1,Rabies,53,31
+Fatima,2024,1,Rabies,33,9
+Katangawan,2024,1,Rabies,18,7
+Labangal,2024,1,Rabies,43,15
+Lagao,2024,1,Rabies,93,44
+Ligaya,2024,1,Rabies,9,4
+Mabuhay,2024,1,Rabies,28,13
+Olympog,2024,1,Rabies,11,5
+San Isidro,2024,1,Rabies,65,24
+San Jose,2024,1,Rabies,26,12
+Siguel,2024,1,Rabies,23,11
+Sinawal,2024,1,Rabies,6,2
+Tambler,2024,1,Rabies,33,15
+Tinagacan,2024,1,Rabies,5,2
+Upper Labay,2024,1,Rabies,5,2
+Apopong,2024,2,Rabies,57,25
+Baluan,2024,2,Rabies,12,6
+Batomelong,2024,2,Rabies,2,1
+Buayan,2024,2,Rabies,9,3
+Bula,2024,2,Rabies,30,13
+Calumpang,2024,2,Rabies,78,31
+City Heights,2024,2,Rabies,89,51
+Conel,2024,2,Rabies,38,21
+Dadiangas East,2024,2,Rabies,12,6
+Dadiangas North,2024,2,Rabies,10,4
+Dadiangas South,2024,2,Rabies,11,5
+Dadiangas West,2024,2,Rabies,87,59
+Fatima,2024,2,Rabies,50,19
+Katangawan,2024,2,Rabies,16,6
+Labangal,2024,2,Rabies,61,21
+Lagao,2024,2,Rabies,70,27
+Ligaya,2024,2,Rabies,7,3
+Mabuhay,2024,2,Rabies,43,21
+Olympog,2024,2,Rabies,4,2
+San Isidro,2024,2,Rabies,142,73
+San Jose,2024,2,Rabies,21,10
+Siguel,2024,2,Rabies,16,7
+Sinawal,2024,2,Rabies,6,2
+Tambler,2024,2,Rabies,30,13
+Tinagacan,2024,2,Rabies,13,6
+Upper Labay,2024,2,Rabies,3,1
+Apopong,2024,3,Rabies,67,31
+Baluan,2024,3,Rabies,14,6
+Batomelong,2024,3,Rabies,3,1
+Buayan,2024,3,Rabies,16,6
+Bula,2024,3,Rabies,41,13
+Calumpang,2024,3,Rabies,81,38
+City Heights,2024,3,Rabies,32,11
+Conel,2024,3,Rabies,28,13
+Dadiangas East,2024,3,Rabies,50,28
+Dadiangas North,2024,3,Rabies,7,3
+Dadiangas South,2024,3,Rabies,17,9
+Dadiangas West,2024,3,Rabies,41,22
+Fatima,2024,3,Rabies,58,20
+Katangawan,2024,3,Rabies,23,11
+Labangal,2024,3,Rabies,126,50
+Lagao,2024,3,Rabies,77,32
+Ligaya,2024,3,Rabies,8,3
+Mabuhay,2024,3,Rabies,54,17
+Olympog,2024,3,Rabies,5,2
+San Isidro,2024,3,Rabies,146,59
+San Jose,2024,3,Rabies,15,5
+Siguel,2024,3,Rabies,13,6
+Sinawal,2024,3,Rabies,7,2
+Tambler,2024,3,Rabies,22,6
+Tinagacan,2024,3,Rabies,7,3
+Upper Labay,2024,3,Rabies,5,2
+Apopong,2024,4,Rabies,70,33
+Baluan,2024,4,Rabies,10,5
+Batomelong,2024,4,Rabies,4,2
+Buayan,2024,4,Rabies,14,7
+Bula,2024,4,Rabies,48,19
+Calumpang,2024,4,Rabies,85,31
+City Heights,2024,4,Rabies,31,11
+Conel,2024,4,Rabies,33,18
+Dadiangas East,2024,4,Rabies,31,17
+Dadiangas North,2024,4,Rabies,7,3
+Dadiangas South,2024,4,Rabies,25,11
+Dadiangas West,2024,4,Rabies,42,24
+Fatima,2024,4,Rabies,49,10
+Katangawan,2024,4,Rabies,25,9
+Labangal,2024,4,Rabies,101,35
+Lagao,2024,4,Rabies,72,25
+Ligaya,2024,4,Rabies,7,3
+Mabuhay,2024,4,Rabies,54,25
+Olympog,2024,4,Rabies,8,4
+San Isidro,2024,4,Rabies,105,45
+San Jose,2024,4,Rabies,15,5
+Siguel,2024,4,Rabies,10,3
+Sinawal,2024,4,Rabies,11,4
+Tambler,2024,4,Rabies,36,12
+Tinagacan,2024,4,Rabies,13,6
+Upper Labay,2024,4,Rabies,3,1
+Apopong,2024,5,Rabies,203,109
+Baluan,2024,5,Rabies,4,1
+Batomelong,2024,5,Rabies,3,1
+Buayan,2024,5,Rabies,22,9
+Bula,2024,5,Rabies,40,16
+Calumpang,2024,5,Rabies,73,31
+City Heights,2024,5,Rabies,28,8
+Conel,2024,5,Rabies,32,16
+Dadiangas East,2024,5,Rabies,34,18
+Dadiangas North,2024,5,Rabies,7,2
+Dadiangas South,2024,5,Rabies,26,14
+Dadiangas West,2024,5,Rabies,38,17
+Fatima,2024,5,Rabies,67,24
+Katangawan,2024,5,Rabies,27,12
+Labangal,2024,5,Rabies,124,41
+Lagao,2024,5,Rabies,89,36
+Ligaya,2024,5,Rabies,9,4
+Mabuhay,2024,5,Rabies,47,23
+Olympog,2024,5,Rabies,8,5
+San Isidro,2024,5,Rabies,69,26
+San Jose,2024,5,Rabies,15,5
+Siguel,2024,5,Rabies,14,6
+Sinawal,2024,5,Rabies,9,4
+Tambler,2024,5,Rabies,35,14
+Tinagacan,2024,5,Rabies,12,4
+Upper Labay,2024,5,Rabies,5,2
+Apopong,2024,6,Rabies,158,93
+Baluan,2024,6,Rabies,5,1
+Batomelong,2024,6,Rabies,14,7
+Buayan,2024,6,Rabies,11,4
+Bula,2024,6,Rabies,26,8
+Calumpang,2024,6,Rabies,59,18
+City Heights,2024,6,Rabies,23,7
+Conel,2024,6,Rabies,15,7
+Dadiangas East,2024,6,Rabies,20,12
+Dadiangas North,2024,6,Rabies,8,4
+Dadiangas South,2024,6,Rabies,24,12
+Dadiangas West,2024,6,Rabies,27,13
+Fatima,2024,6,Rabies,78,46
+Katangawan,2024,6,Rabies,14,5
+Labangal,2024,6,Rabies,98,46
+Lagao,2024,6,Rabies,68,27
+Ligaya,2024,6,Rabies,4,2
+Mabuhay,2024,6,Rabies,20,7
+Olympog,2024,6,Rabies,29,18
+San Isidro,2024,6,Rabies,92,48
+San Jose,2024,6,Rabies,15,4
+Siguel,2024,6,Rabies,11,5
+Sinawal,2024,6,Rabies,7,2
+Tambler,2024,6,Rabies,45,21
+Tinagacan,2024,6,Rabies,15,8
+Upper Labay,2024,6,Rabies,4,2
+Apopong,2024,7,Rabies,74,33
+Baluan,2024,7,Rabies,7,2
+Batomelong,2024,7,Rabies,12,6
+Buayan,2024,7,Rabies,11,6
+Bula,2024,7,Rabies,25,10
+Calumpang,2024,7,Rabies,234,130
+City Heights,2024,7,Rabies,16,5
+Conel,2024,7,Rabies,18,8
+Dadiangas East,2024,7,Rabies,16,7
+Dadiangas North,2024,7,Rabies,4,1
+Dadiangas South,2024,7,Rabies,19,10
+Dadiangas West,2024,7,Rabies,39,22
+Fatima,2024,7,Rabies,63,24
+Katangawan,2024,7,Rabies,17,7
+Labangal,2024,7,Rabies,86,38
+Lagao,2024,7,Rabies,53,18
+Ligaya,2024,7,Rabies,6,2
+Mabuhay,2024,7,Rabies,43,16
+Olympog,2024,7,Rabies,19,13
+San Isidro,2024,7,Rabies,69,29
+San Jose,2024,7,Rabies,10,2
+Siguel,2024,7,Rabies,13,6
+Sinawal,2024,7,Rabies,10,5
+Tambler,2024,7,Rabies,24,8
+Tinagacan,2024,7,Rabies,18,9
+Upper Labay,2024,7,Rabies,1,0
+Apopong,2024,8,Rabies,54,24
+Baluan,2024,8,Rabies,7,3
+Batomelong,2024,8,Rabies,6,3
+Buayan,2024,8,Rabies,13,4
+Bula,2024,8,Rabies,21,7
+Calumpang,2024,8,Rabies,128,56
+City Heights,2024,8,Rabies,69,40
+Conel,2024,8,Rabies,19,7
+Dadiangas East,2024,8,Rabies,10,4
+Dadiangas North,2024,8,Rabies,5,2
+Dadiangas South,2024,8,Rabies,12,6
+Dadiangas West,2024,8,Rabies,40,21
+Fatima,2024,8,Rabies,56,18
+Katangawan,2024,8,Rabies,69,43
+Labangal,2024,8,Rabies,86,42
+Lagao,2024,8,Rabies,41,11
+Ligaya,2024,8,Rabies,2,1
+Mabuhay,2024,8,Rabies,50,22
+Olympog,2024,8,Rabies,15,8
+San Isidro,2024,8,Rabies,58,24
+San Jose,2024,8,Rabies,22,10
+Siguel,2024,8,Rabies,12,5
+Sinawal,2024,8,Rabies,14,5
+Tambler,2024,8,Rabies,24,9
+Tinagacan,2024,8,Rabies,12,6
+Upper Labay,2024,8,Rabies,4,2
+Apopong,2024,9,Rabies,63,32
+Baluan,2024,9,Rabies,6,2
+Batomelong,2024,9,Rabies,6,2
+Buayan,2024,9,Rabies,7,2
+Bula,2024,9,Rabies,19,6
+Calumpang,2024,9,Rabies,449,283
+City Heights,2024,9,Rabies,38,15
+Conel,2024,9,Rabies,27,12
+Dadiangas East,2024,9,Rabies,6,3
+Dadiangas North,2024,9,Rabies,8,3
+Dadiangas South,2024,9,Rabies,6,2
+Dadiangas West,2024,9,Rabies,20,10
+Fatima,2024,9,Rabies,64,23
+Katangawan,2024,9,Rabies,39,21
+Labangal,2024,9,Rabies,73,28
+Lagao,2024,9,Rabies,52,24
+Ligaya,2024,9,Rabies,3,1
+Mabuhay,2024,9,Rabies,37,14
+Olympog,2024,9,Rabies,7,4
+San Isidro,2024,9,Rabies,36,11
+San Jose,2024,9,Rabies,18,7
+Siguel,2024,9,Rabies,20,9
+Sinawal,2024,9,Rabies,15,9
+Tambler,2024,9,Rabies,30,10
+Tinagacan,2024,9,Rabies,17,6
+Upper Labay,2024,9,Rabies,2,1
+Apopong,2024,10,Rabies,46,21
+Baluan,2024,10,Rabies,6,2
+Batomelong,2024,10,Rabies,3,1
+Buayan,2024,10,Rabies,16,7
+Bula,2024,10,Rabies,19,8
+Calumpang,2024,10,Rabies,187,98
+City Heights,2024,10,Rabies,50,17
+Conel,2024,10,Rabies,16,8
+Dadiangas East,2024,10,Rabies,17,9
+Dadiangas North,2024,10,Rabies,4,2
+Dadiangas South,2024,10,Rabies,4,1
+Dadiangas West,2024,10,Rabies,16,7
+Fatima,2024,10,Rabies,78,34
+Katangawan,2024,10,Rabies,27,11
+Labangal,2024,10,Rabies,71,22
+Lagao,2024,10,Rabies,42,13
+Ligaya,2024,10,Rabies,4,2
+Mabuhay,2024,10,Rabies,45,19
+Olympog,2024,10,Rabies,7,4
+San Isidro,2024,10,Rabies,53,17
+San Jose,2024,10,Rabies,20,9
+Siguel,2024,10,Rabies,17,8
+Sinawal,2024,10,Rabies,15,6
+Tambler,2024,10,Rabies,76,41
+Tinagacan,2024,10,Rabies,14,7
+Upper Labay,2024,10,Rabies,8,4
+Apopong,2024,11,Rabies,43,16
+Baluan,2024,11,Rabies,10,4
+Batomelong,2024,11,Rabies,2,1
+Buayan,2024,11,Rabies,17,5
+Bula,2024,11,Rabies,32,11
+Calumpang,2024,11,Rabies,226,113
+City Heights,2024,11,Rabies,23,9
+Conel,2024,11,Rabies,19,8
+Dadiangas East,2024,11,Rabies,11,5
+Dadiangas North,2024,11,Rabies,4,2
+Dadiangas South,2024,11,Rabies,5,2
+Dadiangas West,2024,11,Rabies,12,5
+Fatima,2024,11,Rabies,99,41
+Katangawan,2024,11,Rabies,29,13
+Labangal,2024,11,Rabies,60,18
+Lagao,2024,11,Rabies,61,26
+Ligaya,2024,11,Rabies,5,2
+Mabuhay,2024,11,Rabies,22,8
+Olympog,2024,11,Rabies,6,3
+San Isidro,2024,11,Rabies,82,34
+San Jose,2024,11,Rabies,17,5
+Siguel,2024,11,Rabies,13,5
+Sinawal,2024,11,Rabies,16,6
+Tambler,2024,11,Rabies,146,72
+Tinagacan,2024,11,Rabies,8,4
+Upper Labay,2024,11,Rabies,3,1
+Apopong,2024,12,Rabies,46,18
+Baluan,2024,12,Rabies,4,2
+Batomelong,2024,12,Rabies,1,0
+Buayan,2024,12,Rabies,11,4
+Bula,2024,12,Rabies,27,8
+Calumpang,2024,12,Rabies,161,79
+City Heights,2024,12,Rabies,22,8
+Conel,2024,12,Rabies,11,4
+Dadiangas East,2024,12,Rabies,5,2
+Dadiangas North,2024,12,Rabies,3,1
+Dadiangas South,2024,12,Rabies,20,10
+Dadiangas West,2024,12,Rabies,8,2
+Fatima,2024,12,Rabies,93,40
+Katangawan,2024,12,Rabies,18,7
+Labangal,2024,12,Rabies,68,25
+Lagao,2024,12,Rabies,49,16
+Ligaya,2024,12,Rabies,8,4
+Mabuhay,2024,12,Rabies,35,14
+Olympog,2024,12,Rabies,6,3
+San Isidro,2024,12,Rabies,46,16
+San Jose,2024,12,Rabies,17,7
+Siguel,2024,12,Rabies,26,13
+Sinawal,2024,12,Rabies,12,5
+Tambler,2024,12,Rabies,89,53
+Tinagacan,2024,12,Rabies,8,4
+Upper Labay,2024,12,Rabies,3,1
+Apopong,2025,1,Rabies,98,32
+Baluan,2025,1,Rabies,18,5
+Batomelong,2025,1,Rabies,3,1
+Buayan,2025,1,Rabies,29,9
+Bula,2025,1,Rabies,52,16
+Calumpang,2025,1,Rabies,207,92
+City Heights,2025,1,Rabies,36,12
+Conel,2025,1,Rabies,83,45
+Dadiangas East,2025,1,Rabies,48,27
+Dadiangas North,2025,1,Rabies,5,2
+Dadiangas South,2025,1,Rabies,32,13
+Dadiangas West,2025,1,Rabies,24,10
+Fatima,2025,1,Rabies,203,90
+Katangawan,2025,1,Rabies,40,18
+Labangal,2025,1,Rabies,174,54
+Lagao,2025,1,Rabies,53,16
+Ligaya,2025,1,Rabies,14,5
+Mabuhay,2025,1,Rabies,67,25
+Olympog,2025,1,Rabies,8,4
+San Isidro,2025,1,Rabies,92,41
+San Jose,2025,1,Rabies,36,11
+Siguel,2025,1,Rabies,166,95
+Sinawal,2025,1,Rabies,30,14
+Tambler,2025,1,Rabies,102,57
+Tinagacan,2025,1,Rabies,13,5
+Upper Labay,2025,1,Rabies,4,1
+Apopong,2025,2,Rabies,117,52
+Baluan,2025,2,Rabies,21,7
+Batomelong,2025,2,Rabies,3,1
+Buayan,2025,2,Rabies,21,8
+Bula,2025,2,Rabies,33,7
+Calumpang,2025,2,Rabies,272,111
+City Heights,2025,2,Rabies,57,22
+Conel,2025,2,Rabies,45,20
+Dadiangas East,2025,2,Rabies,30,14
+Dadiangas North,2025,2,Rabies,9,4
+Dadiangas South,2025,2,Rabies,143,84
+Dadiangas West,2025,2,Rabies,27,11
+Fatima,2025,2,Rabies,215,113
+Katangawan,2025,2,Rabies,31,13
+Labangal,2025,2,Rabies,245,92
+Lagao,2025,2,Rabies,39,12
+Ligaya,2025,2,Rabies,8,2
+Mabuhay,2025,2,Rabies,81,33
+Olympog,2025,2,Rabies,7,3
+San Isidro,2025,2,Rabies,275,118
+San Jose,2025,2,Rabies,43,18
+Siguel,2025,2,Rabies,128,80
+Sinawal,2025,2,Rabies,32,14
+Tambler,2025,2,Rabies,70,33
+Tinagacan,2025,2,Rabies,16,5
+Upper Labay,2025,2,Rabies,5,2
+Apopong,2025,3,Rabies,138,53
+Baluan,2025,3,Rabies,17,5
+Batomelong,2025,3,Rabies,8,2
+Buayan,2025,3,Rabies,26,10
+Bula,2025,3,Rabies,105,44
+Calumpang,2025,3,Rabies,309,160
+City Heights,2025,3,Rabies,35,12
+Conel,2025,3,Rabies,76,43
+Dadiangas East,2025,3,Rabies,30,15
+Dadiangas North,2025,3,Rabies,13,6
+Dadiangas South,2025,3,Rabies,80,46
+Dadiangas West,2025,3,Rabies,25,9
+Fatima,2025,3,Rabies,585,370
+Katangawan,2025,3,Rabies,80,36
+Labangal,2025,3,Rabies,223,64
+Lagao,2025,3,Rabies,70,21
+Ligaya,2025,3,Rabies,6,2
+Mabuhay,2025,3,Rabies,95,46
+Olympog,2025,3,Rabies,7,3
+San Isidro,2025,3,Rabies,990,560
+San Jose,2025,3,Rabies,38,17
+Siguel,2025,3,Rabies,65,30
+Sinawal,2025,3,Rabies,18,7
+Tambler,2025,3,Rabies,108,45
+Tinagacan,2025,3,Rabies,10,5
+Upper Labay,2025,3,Rabies,5,2
+Apopong,2025,4,Rabies,83,30
+Baluan,2025,4,Rabies,98,47
+Batomelong,2025,4,Rabies,6,2
+Buayan,2025,4,Rabies,37,12
+Bula,2025,4,Rabies,127,51
+Calumpang,2025,4,Rabies,437,205
+City Heights,2025,4,Rabies,55,27
+Conel,2025,4,Rabies,61,32
+Dadiangas East,2025,4,Rabies,30,13
+Dadiangas North,2025,4,Rabies,17,7
+Dadiangas South,2025,4,Rabies,42,20
+Dadiangas West,2025,4,Rabies,58,27
+Fatima,2025,4,Rabies,344,166
+Katangawan,2025,4,Rabies,93,50
+Labangal,2025,4,Rabies,230,85
+Lagao,2025,4,Rabies,114,32
+Ligaya,2025,4,Rabies,20,10
+Mabuhay,2025,4,Rabies,134,57
+Olympog,2025,4,Rabies,9,4
+San Isidro,2025,4,Rabies,535,251
+San Jose,2025,4,Rabies,75,32
+Siguel,2025,4,Rabies,52,23
+Sinawal,2025,4,Rabies,16,6
+Tambler,2025,4,Rabies,135,70
+Tinagacan,2025,4,Rabies,15,5
+Upper Labay,2025,4,Rabies,9,4
+Apopong,2025,5,Rabies,72,22
+Baluan,2025,5,Rabies,29,12
+Batomelong,2025,5,Rabies,7,2
+Buayan,2025,5,Rabies,81,38
+Bula,2025,5,Rabies,144,49
+Calumpang,2025,5,Rabies,377,218
+City Heights,2025,5,Rabies,75,22
+Conel,2025,5,Rabies,25,9
+Dadiangas East,2025,5,Rabies,16,7
+Dadiangas North,2025,5,Rabies,23,9
+Dadiangas South,2025,5,Rabies,44,18
+Dadiangas West,2025,5,Rabies,54,22
+Fatima,2025,5,Rabies,405,199
+Katangawan,2025,5,Rabies,81,29
+Labangal,2025,5,Rabies,215,80
+Lagao,2025,5,Rabies,147,55
+Ligaya,2025,5,Rabies,19,7
+Mabuhay,2025,5,Rabies,120,40
+Olympog,2025,5,Rabies,6,2
+San Isidro,2025,5,Rabies,661,298
+San Jose,2025,5,Rabies,58,22
+Siguel,2025,5,Rabies,36,13
+Sinawal,2025,5,Rabies,14,5
+Tambler,2025,5,Rabies,142,65
+Tinagacan,2025,5,Rabies,13,4
+Upper Labay,2025,5,Rabies,8,3
+Apopong,2025,6,Rabies,52,13
+Baluan,2025,6,Rabies,34,15
+Batomelong,2025,6,Rabies,10,4
+Buayan,2025,6,Rabies,50,25
+Bula,2025,6,Rabies,131,52
+Calumpang,2025,6,Rabies,259,92
+City Heights,2025,6,Rabies,79,24
+Conel,2025,6,Rabies,86,37
+Dadiangas East,2025,6,Rabies,15,7
+Dadiangas North,2025,6,Rabies,22,10
+Dadiangas South,2025,6,Rabies,32,17
+Dadiangas West,2025,6,Rabies,17,5
+Fatima,2025,6,Rabies,144,58
+Katangawan,2025,6,Rabies,56,25
+Labangal,2025,6,Rabies,126,36
+Lagao,2025,6,Rabies,163,63
+Ligaya,2025,6,Rabies,60,32
+Mabuhay,2025,6,Rabies,72,30
+Olympog,2025,6,Rabies,9,4
+San Isidro,2025,6,Rabies,386,156
+San Jose,2025,6,Rabies,97,51
+Siguel,2025,6,Rabies,28,10
+Sinawal,2025,6,Rabies,15,5
+Tambler,2025,6,Rabies,128,59
+Tinagacan,2025,6,Rabies,18,6
+Upper Labay,2025,6,Rabies,7,2
+Apopong,2025,7,Rabies,77,32
+Baluan,2025,7,Rabies,33,16
+Batomelong,2025,7,Rabies,5,2
+Buayan,2025,7,Rabies,51,21
+Bula,2025,7,Rabies,107,25
+Calumpang,2025,7,Rabies,186,59
+City Heights,2025,7,Rabies,44,13
+Conel,2025,7,Rabies,34,14
+Dadiangas East,2025,7,Rabies,15,6
+Dadiangas North,2025,7,Rabies,13,6
+Dadiangas South,2025,7,Rabies,35,15
+Dadiangas West,2025,7,Rabies,34,15
+Fatima,2025,7,Rabies,166,64
+Katangawan,2025,7,Rabies,57,26
+Labangal,2025,7,Rabies,78,20
+Lagao,2025,7,Rabies,99,37
+Ligaya,2025,7,Rabies,25,12
+Mabuhay,2025,7,Rabies,69,28
+Olympog,2025,7,Rabies,5,2
+San Isidro,2025,7,Rabies,280,139
+San Jose,2025,7,Rabies,56,21
+Siguel,2025,7,Rabies,32,13
+Sinawal,2025,7,Rabies,11,4
+Tambler,2025,7,Rabies,59,26
+Tinagacan,2025,7,Rabies,22,9
+Upper Labay,2025,7,Rabies,21,8
+Apopong,2025,8,Rabies,171,80
+Baluan,2025,8,Rabies,20,7
+Batomelong,2025,8,Rabies,7,3
+Buayan,2025,8,Rabies,49,18
+Bula,2025,8,Rabies,98,37
+Calumpang,2025,8,Rabies,153,64
+City Heights,2025,8,Rabies,39,12
+Conel,2025,8,Rabies,42,18
+Dadiangas East,2025,8,Rabies,10,4
+Dadiangas North,2025,8,Rabies,33,16
+Dadiangas South,2025,8,Rabies,26,11
+Dadiangas West,2025,8,Rabies,51,30
+Fatima,2025,8,Rabies,132,51
+Katangawan,2025,8,Rabies,36,10
+Labangal,2025,8,Rabies,91,34
+Lagao,2025,8,Rabies,156,85
+Ligaya,2025,8,Rabies,45,22
+Mabuhay,2025,8,Rabies,44,19
+Olympog,2025,8,Rabies,6,2
+San Isidro,2025,8,Rabies,155,54
+San Jose,2025,8,Rabies,47,21
+Siguel,2025,8,Rabies,24,9
+Sinawal,2025,8,Rabies,13,4
+Tambler,2025,8,Rabies,33,11
+Tinagacan,2025,8,Rabies,15,6
+Upper Labay,2025,8,Rabies,14,6
+Apopong,2025,9,Rabies,121,51
+Baluan,2025,9,Rabies,30,12
+Batomelong,2025,9,Rabies,10,3
+Buayan,2025,9,Rabies,45,19
+Bula,2025,9,Rabies,92,43
+Calumpang,2025,9,Rabies,151,65
+City Heights,2025,9,Rabies,31,9
+Conel,2025,9,Rabies,60,30
+Dadiangas East,2025,9,Rabies,24,10
+Dadiangas North,2025,9,Rabies,18,8
+Dadiangas South,2025,9,Rabies,24,7
+Dadiangas West,2025,9,Rabies,27,12
+Fatima,2025,9,Rabies,84,29
+Katangawan,2025,9,Rabies,46,20
+Labangal,2025,9,Rabies,132,55
+Lagao,2025,9,Rabies,223,80
+Ligaya,2025,9,Rabies,13,6
+Mabuhay,2025,9,Rabies,36,10
+Olympog,2025,9,Rabies,4,1
+San Isidro,2025,9,Rabies,181,80
+San Jose,2025,9,Rabies,56,25
+Siguel,2025,9,Rabies,19,6
+Sinawal,2025,9,Rabies,11,3
+Tambler,2025,9,Rabies,19,5
+Tinagacan,2025,9,Rabies,18,7
+Upper Labay,2025,9,Rabies,19,12
+Apopong,2025,10,Rabies,119,51
+Baluan,2025,10,Rabies,29,12
+Batomelong,2025,10,Rabies,6,2
+Buayan,2025,10,Rabies,27,9
+Bula,2025,10,Rabies,339,163
+Calumpang,2025,10,Rabies,159,66
+City Heights,2025,10,Rabies,28,10
+Conel,2025,10,Rabies,31,13
+Dadiangas East,2025,10,Rabies,29,13
+Dadiangas North,2025,10,Rabies,11,4
+Dadiangas South,2025,10,Rabies,24,10
+Dadiangas West,2025,10,Rabies,30,13
+Fatima,2025,10,Rabies,73,20
+Katangawan,2025,10,Rabies,44,14
+Labangal,2025,10,Rabies,145,59
+Lagao,2025,10,Rabies,184,78
+Ligaya,2025,10,Rabies,13,5
+Mabuhay,2025,10,Rabies,35,10
+Olympog,2025,10,Rabies,5,2
+San Isidro,2025,10,Rabies,653,355
+San Jose,2025,10,Rabies,65,24
+Siguel,2025,10,Rabies,14,4
+Sinawal,2025,10,Rabies,10,3
+Tambler,2025,10,Rabies,20,5
+Tinagacan,2025,10,Rabies,14,6
+Upper Labay,2025,10,Rabies,11,5
+Apopong,2025,11,Rabies,93,34
+Baluan,2025,11,Rabies,16,6
+Batomelong,2025,11,Rabies,8,2
+Buayan,2025,11,Rabies,29,12
+Bula,2025,11,Rabies,195,95
+Calumpang,2025,11,Rabies,145,58
+City Heights,2025,11,Rabies,60,21
+Conel,2025,11,Rabies,30,16
+Dadiangas East,2025,11,Rabies,94,59
+Dadiangas North,2025,11,Rabies,14,6
+Dadiangas South,2025,11,Rabies,38,16
+Dadiangas West,2025,11,Rabies,26,10
+Fatima,2025,11,Rabies,133,45
+Katangawan,2025,11,Rabies,30,11
+Labangal,2025,11,Rabies,142,41
+Lagao,2025,11,Rabies,168,64
+Ligaya,2025,11,Rabies,12,4
+Mabuhay,2025,11,Rabies,46,16
+Olympog,2025,11,Rabies,5,2
+San Isidro,2025,11,Rabies,320,164
+San Jose,2025,11,Rabies,43,18
+Siguel,2025,11,Rabies,9,3
+Sinawal,2025,11,Rabies,12,4
+Tambler,2025,11,Rabies,45,16
+Tinagacan,2025,11,Rabies,18,7
+Upper Labay,2025,11,Rabies,8,3
+Apopong,2025,12,Rabies,51,21
+Baluan,2025,12,Rabies,24,10
+Batomelong,2025,12,Rabies,12,5
+Buayan,2025,12,Rabies,59,28
+Bula,2025,12,Rabies,113,47
+Calumpang,2025,12,Rabies,133,47
+City Heights,2025,12,Rabies,42,12
+Conel,2025,12,Rabies,32,13
+Dadiangas East,2025,12,Rabies,46,24
+Dadiangas North,2025,12,Rabies,20,12
+Dadiangas South,2025,12,Rabies,32,14
+Dadiangas West,2025,12,Rabies,32,13
+Fatima,2025,12,Rabies,130,51
+Katangawan,2025,12,Rabies,32,10
+Labangal,2025,12,Rabies,72,14
+Lagao,2025,12,Rabies,191,83
+Ligaya,2025,12,Rabies,11,4
+Mabuhay,2025,12,Rabies,44,13
+Olympog,2025,12,Rabies,7,3
+San Isidro,2025,12,Rabies,302,119
+San Jose,2025,12,Rabies,23,5
+Siguel,2025,12,Rabies,13,4
+Sinawal,2025,12,Rabies,10,3
+Tambler,2025,12,Rabies,62,26
+Tinagacan,2025,12,Rabies,60,36
+Upper Labay,2025,12,Rabies,8,3
+Apopong,2026,1,Rabies,30,8
+Baluan,2026,1,Rabies,21,8
+Batomelong,2026,1,Rabies,15,7
+Buayan,2026,1,Rabies,59,18
+Bula,2026,1,Rabies,80,26
+Calumpang,2026,1,Rabies,79,27
+City Heights,2026,1,Rabies,34,12
+Conel,2026,1,Rabies,35,17
+Dadiangas East,2026,1,Rabies,25,12
+Dadiangas North,2026,1,Rabies,14,5
+Dadiangas South,2026,1,Rabies,26,10
+Dadiangas West,2026,1,Rabies,23,8
+Fatima,2026,1,Rabies,88,32
+Katangawan,2026,1,Rabies,38,17
+Labangal,2026,1,Rabies,124,57
+Lagao,2026,1,Rabies,117,41
+Ligaya,2026,1,Rabies,19,8
+Mabuhay,2026,1,Rabies,56,21
+Olympog,2026,1,Rabies,9,3
+San Isidro,2026,1,Rabies,169,74
+San Jose,2026,1,Rabies,23,8
+Siguel,2026,1,Rabies,19,8
+Sinawal,2026,1,Rabies,8,3
+Tambler,2026,1,Rabies,43,15
+Tinagacan,2026,1,Rabies,32,16
+Upper Labay,2026,1,Rabies,10,4
+Apopong,2026,2,Rabies,41,11
+Baluan,2026,2,Rabies,46,22
+Batomelong,2026,2,Rabies,13,5
+Buayan,2026,2,Rabies,62,31
+Bula,2026,2,Rabies,114,42
+Calumpang,2026,2,Rabies,105,35
+City Heights,2026,2,Rabies,50,20
+Conel,2026,2,Rabies,34,13
+Dadiangas East,2026,2,Rabies,8,2
+Dadiangas North,2026,2,Rabies,10,3
+Dadiangas South,2026,2,Rabies,29,16
+Dadiangas West,2026,2,Rabies,20,7
+Fatima,2026,2,Rabies,104,32
+Katangawan,2026,2,Rabies,36,15
+Labangal,2026,2,Rabies,112,43
+Lagao,2026,2,Rabies,81,28
+Ligaya,2026,2,Rabies,18,7
+Mabuhay,2026,2,Rabies,89,49
+Olympog,2026,2,Rabies,6,3
+San Isidro,2026,2,Rabies,582,348
+San Jose,2026,2,Rabies,31,13
+Siguel,2026,2,Rabies,58,28
+Sinawal,2026,2,Rabies,9,3
+Tambler,2026,2,Rabies,35,11
+Tinagacan,2026,2,Rabies,69,46
+Upper Labay,2026,2,Rabies,7,3
+Apopong,2026,3,Rabies,61,22
+Baluan,2026,3,Rabies,32,13
+Batomelong,2026,3,Rabies,13,6
+Buayan,2026,3,Rabies,41,17
+Bula,2026,3,Rabies,127,48
+Calumpang,2026,3,Rabies,115,49
+City Heights,2026,3,Rabies,39,13
+Conel,2026,3,Rabies,31,14
+Dadiangas East,2026,3,Rabies,8,2
+Dadiangas North,2026,3,Rabies,8,3
+Dadiangas South,2026,3,Rabies,40,21
+Dadiangas West,2026,3,Rabies,28,12
+Fatima,2026,3,Rabies,61,20
+Katangawan,2026,3,Rabies,46,21
+Labangal,2026,3,Rabies,161,61
+Lagao,2026,3,Rabies,117,49
+Ligaya,2026,3,Rabies,12,4
+Mabuhay,2026,3,Rabies,107,40
+Olympog,2026,3,Rabies,9,4
+San Isidro,2026,3,Rabies,439,175
+San Jose,2026,3,Rabies,34,12
+Siguel,2026,3,Rabies,119,60
+Sinawal,2026,3,Rabies,8,3
+Tambler,2026,3,Rabies,40,16
+Tinagacan,2026,3,Rabies,44,22
+Upper Labay,2026,3,Rabies,9,4
+Apopong,2026,4,Rabies,46,15
+Baluan,2026,4,Rabies,26,9
+Batomelong,2026,4,Rabies,11,5
+Buayan,2026,4,Rabies,165,111
+Bula,2026,4,Rabies,377,221
+Calumpang,2026,4,Rabies,132,42
+City Heights,2026,4,Rabies,55,14
+Conel,2026,4,Rabies,45,18
+Dadiangas East,2026,4,Rabies,13,5
+Dadiangas North,2026,4,Rabies,22,10
+Dadiangas South,2026,4,Rabies,21,8
+Dadiangas West,2026,4,Rabies,24,8
+Fatima,2026,4,Rabies,72,22
+Katangawan,2026,4,Rabies,35,11
+Labangal,2026,4,Rabies,151,51
+Lagao,2026,4,Rabies,152,53
+Ligaya,2026,4,Rabies,10,4
+Mabuhay,2026,4,Rabies,393,199
+Olympog,2026,4,Rabies,10,4
+San Isidro,2026,4,Rabies,185,69
+San Jose,2026,4,Rabies,48,20
+Siguel,2026,4,Rabies,39,11
+Sinawal,2026,4,Rabies,8,2
+Tambler,2026,4,Rabies,32,12
+Tinagacan,2026,4,Rabies,29,10
+Upper Labay,2026,4,Rabies,5,2
+Apopong,2026,5,Rabies,69,16
+Baluan,2026,5,Rabies,29,10
+Batomelong,2026,5,Rabies,15,7
+Buayan,2026,5,Rabies,83,41
+Bula,2026,5,Rabies,271,140
+Calumpang,2026,5,Rabies,172,64
+City Heights,2026,5,Rabies,38,11
+Conel,2026,5,Rabies,34,15
+Dadiangas East,2026,5,Rabies,13,4
+Dadiangas North,2026,5,Rabies,24,9
+Dadiangas South,2026,5,Rabies,25,10
+Dadiangas West,2026,5,Rabies,29,12
+Fatima,2026,5,Rabies,97,28
+Katangawan,2026,5,Rabies,30,11
+Labangal,2026,5,Rabies,205,78
+Lagao,2026,5,Rabies,105,39
+Ligaya,2026,5,Rabies,10,3
+Mabuhay,2026,5,Rabies,266,138
+Olympog,2026,5,Rabies,12,5
+San Isidro,2026,5,Rabies,171,70
+San Jose,2026,5,Rabies,35,18
+Siguel,2026,5,Rabies,37,12
+Sinawal,2026,5,Rabies,12,3
+Tambler,2026,5,Rabies,38,9
+Tinagacan,2026,5,Rabies,25,9
+Upper Labay,2026,5,Rabies,8,3
+Apopong,2026,6,Rabies,65,19
+Baluan,2026,6,Rabies,27,13
+Batomelong,2026,6,Rabies,13,6
+Buayan,2026,6,Rabies,37,16
+Bula,2026,6,Rabies,130,62
+Calumpang,2026,6,Rabies,98,31
+City Heights,2026,6,Rabies,61,24
+Conel,2026,6,Rabies,41,17
+Dadiangas East,2026,6,Rabies,12,4
+Dadiangas North,2026,6,Rabies,18,10
+Dadiangas South,2026,6,Rabies,25,10
+Dadiangas West,2026,6,Rabies,27,10
+Fatima,2026,6,Rabies,74,20
+Katangawan,2026,6,Rabies,45,18
+Labangal,2026,6,Rabies,177,65
+Lagao,2026,6,Rabies,135,46
+Ligaya,2026,6,Rabies,9,3
+Mabuhay,2026,6,Rabies,155,57
+Olympog,2026,6,Rabies,10,4
+San Isidro,2026,6,Rabies,110,34
+San Jose,2026,6,Rabies,27,8
+Siguel,2026,6,Rabies,28,13
+Sinawal,2026,6,Rabies,7,2
+Tambler,2026,6,Rabies,167,79
+Tinagacan,2026,6,Rabies,15,6
+Upper Labay,2026,6,Rabies,9,3
+Apopong,2023,1,Leptospirosis,0,
+Baluan,2023,1,Leptospirosis,0,
+Batomelong,2023,1,Leptospirosis,0,
+Buayan,2023,1,Leptospirosis,0,
+Bula,2023,1,Leptospirosis,0,
+Calumpang,2023,1,Leptospirosis,0,
+City Heights,2023,1,Leptospirosis,0,
+Conel,2023,1,Leptospirosis,0,
+Dadiangas East,2023,1,Leptospirosis,0,
+Dadiangas North,2023,1,Leptospirosis,0,
+Dadiangas South,2023,1,Leptospirosis,0,
+Dadiangas West,2023,1,Leptospirosis,0,
+Fatima,2023,1,Leptospirosis,0,
+Katangawan,2023,1,Leptospirosis,0,
+Labangal,2023,1,Leptospirosis,0,
+Lagao,2023,1,Leptospirosis,0,
+Ligaya,2023,1,Leptospirosis,0,
+Mabuhay,2023,1,Leptospirosis,0,
+Olympog,2023,1,Leptospirosis,0,
+San Isidro,2023,1,Leptospirosis,0,
+San Jose,2023,1,Leptospirosis,0,
+Siguel,2023,1,Leptospirosis,0,
+Sinawal,2023,1,Leptospirosis,0,
+Tambler,2023,1,Leptospirosis,0,
+Tinagacan,2023,1,Leptospirosis,0,
+Upper Labay,2023,1,Leptospirosis,0,
+Apopong,2023,2,Leptospirosis,0,
+Baluan,2023,2,Leptospirosis,0,
+Batomelong,2023,2,Leptospirosis,0,
+Buayan,2023,2,Leptospirosis,0,
+Bula,2023,2,Leptospirosis,0,
+Calumpang,2023,2,Leptospirosis,0,
+City Heights,2023,2,Leptospirosis,0,
+Conel,2023,2,Leptospirosis,0,
+Dadiangas East,2023,2,Leptospirosis,0,
+Dadiangas North,2023,2,Leptospirosis,0,
+Dadiangas South,2023,2,Leptospirosis,0,
+Dadiangas West,2023,2,Leptospirosis,0,
+Fatima,2023,2,Leptospirosis,0,
+Katangawan,2023,2,Leptospirosis,0,
+Labangal,2023,2,Leptospirosis,0,
+Lagao,2023,2,Leptospirosis,0,
+Ligaya,2023,2,Leptospirosis,0,
+Mabuhay,2023,2,Leptospirosis,0,
+Olympog,2023,2,Leptospirosis,0,
+San Isidro,2023,2,Leptospirosis,0,
+San Jose,2023,2,Leptospirosis,0,
+Siguel,2023,2,Leptospirosis,0,
+Sinawal,2023,2,Leptospirosis,0,
+Tambler,2023,2,Leptospirosis,0,
+Tinagacan,2023,2,Leptospirosis,0,
+Upper Labay,2023,2,Leptospirosis,0,
+Apopong,2023,3,Leptospirosis,0,
+Baluan,2023,3,Leptospirosis,0,
+Batomelong,2023,3,Leptospirosis,0,
+Buayan,2023,3,Leptospirosis,0,
+Bula,2023,3,Leptospirosis,0,
+Calumpang,2023,3,Leptospirosis,0,
+City Heights,2023,3,Leptospirosis,0,
+Conel,2023,3,Leptospirosis,0,
+Dadiangas East,2023,3,Leptospirosis,0,
+Dadiangas North,2023,3,Leptospirosis,0,
+Dadiangas South,2023,3,Leptospirosis,0,
+Dadiangas West,2023,3,Leptospirosis,0,
+Fatima,2023,3,Leptospirosis,0,
+Katangawan,2023,3,Leptospirosis,0,
+Labangal,2023,3,Leptospirosis,0,
+Lagao,2023,3,Leptospirosis,0,
+Ligaya,2023,3,Leptospirosis,0,
+Mabuhay,2023,3,Leptospirosis,0,
+Olympog,2023,3,Leptospirosis,0,
+San Isidro,2023,3,Leptospirosis,0,
+San Jose,2023,3,Leptospirosis,0,
+Siguel,2023,3,Leptospirosis,0,
+Sinawal,2023,3,Leptospirosis,0,
+Tambler,2023,3,Leptospirosis,0,
+Tinagacan,2023,3,Leptospirosis,0,
+Upper Labay,2023,3,Leptospirosis,0,
+Apopong,2023,4,Leptospirosis,0,
+Baluan,2023,4,Leptospirosis,0,
+Batomelong,2023,4,Leptospirosis,0,
+Buayan,2023,4,Leptospirosis,0,
+Bula,2023,4,Leptospirosis,0,
+Calumpang,2023,4,Leptospirosis,0,
+City Heights,2023,4,Leptospirosis,0,
+Conel,2023,4,Leptospirosis,0,
+Dadiangas East,2023,4,Leptospirosis,0,
+Dadiangas North,2023,4,Leptospirosis,0,
+Dadiangas South,2023,4,Leptospirosis,0,
+Dadiangas West,2023,4,Leptospirosis,0,
+Fatima,2023,4,Leptospirosis,0,
+Katangawan,2023,4,Leptospirosis,0,
+Labangal,2023,4,Leptospirosis,0,
+Lagao,2023,4,Leptospirosis,0,
+Ligaya,2023,4,Leptospirosis,0,
+Mabuhay,2023,4,Leptospirosis,0,
+Olympog,2023,4,Leptospirosis,0,
+San Isidro,2023,4,Leptospirosis,0,
+San Jose,2023,4,Leptospirosis,0,
+Siguel,2023,4,Leptospirosis,0,
+Sinawal,2023,4,Leptospirosis,0,
+Tambler,2023,4,Leptospirosis,0,
+Tinagacan,2023,4,Leptospirosis,0,
+Upper Labay,2023,4,Leptospirosis,0,
+Apopong,2023,5,Leptospirosis,0,
+Baluan,2023,5,Leptospirosis,0,
+Batomelong,2023,5,Leptospirosis,0,
+Buayan,2023,5,Leptospirosis,0,
+Bula,2023,5,Leptospirosis,0,
+Calumpang,2023,5,Leptospirosis,0,
+City Heights,2023,5,Leptospirosis,0,
+Conel,2023,5,Leptospirosis,0,
+Dadiangas East,2023,5,Leptospirosis,0,
+Dadiangas North,2023,5,Leptospirosis,0,
+Dadiangas South,2023,5,Leptospirosis,0,
+Dadiangas West,2023,5,Leptospirosis,0,
+Fatima,2023,5,Leptospirosis,0,
+Katangawan,2023,5,Leptospirosis,0,
+Labangal,2023,5,Leptospirosis,0,
+Lagao,2023,5,Leptospirosis,0,
+Ligaya,2023,5,Leptospirosis,0,
+Mabuhay,2023,5,Leptospirosis,0,
+Olympog,2023,5,Leptospirosis,0,
+San Isidro,2023,5,Leptospirosis,0,
+San Jose,2023,5,Leptospirosis,0,
+Siguel,2023,5,Leptospirosis,0,
+Sinawal,2023,5,Leptospirosis,0,
+Tambler,2023,5,Leptospirosis,0,
+Tinagacan,2023,5,Leptospirosis,0,
+Upper Labay,2023,5,Leptospirosis,0,
+Apopong,2023,6,Leptospirosis,0,
+Baluan,2023,6,Leptospirosis,0,
+Batomelong,2023,6,Leptospirosis,0,
+Buayan,2023,6,Leptospirosis,0,
+Bula,2023,6,Leptospirosis,0,
+Calumpang,2023,6,Leptospirosis,0,
+City Heights,2023,6,Leptospirosis,0,
+Conel,2023,6,Leptospirosis,0,
+Dadiangas East,2023,6,Leptospirosis,0,
+Dadiangas North,2023,6,Leptospirosis,0,
+Dadiangas South,2023,6,Leptospirosis,0,
+Dadiangas West,2023,6,Leptospirosis,0,
+Fatima,2023,6,Leptospirosis,0,
+Katangawan,2023,6,Leptospirosis,0,
+Labangal,2023,6,Leptospirosis,0,
+Lagao,2023,6,Leptospirosis,0,
+Ligaya,2023,6,Leptospirosis,0,
+Mabuhay,2023,6,Leptospirosis,0,
+Olympog,2023,6,Leptospirosis,0,
+San Isidro,2023,6,Leptospirosis,0,
+San Jose,2023,6,Leptospirosis,0,
+Siguel,2023,6,Leptospirosis,0,
+Sinawal,2023,6,Leptospirosis,0,
+Tambler,2023,6,Leptospirosis,0,
+Tinagacan,2023,6,Leptospirosis,0,
+Upper Labay,2023,6,Leptospirosis,0,
+Apopong,2023,7,Leptospirosis,0,
+Baluan,2023,7,Leptospirosis,0,
+Batomelong,2023,7,Leptospirosis,0,
+Buayan,2023,7,Leptospirosis,0,
+Bula,2023,7,Leptospirosis,0,
+Calumpang,2023,7,Leptospirosis,0,
+City Heights,2023,7,Leptospirosis,0,
+Conel,2023,7,Leptospirosis,0,
+Dadiangas East,2023,7,Leptospirosis,0,
+Dadiangas North,2023,7,Leptospirosis,0,
+Dadiangas South,2023,7,Leptospirosis,0,
+Dadiangas West,2023,7,Leptospirosis,0,
+Fatima,2023,7,Leptospirosis,0,
+Katangawan,2023,7,Leptospirosis,0,
+Labangal,2023,7,Leptospirosis,0,
+Lagao,2023,7,Leptospirosis,0,
+Ligaya,2023,7,Leptospirosis,0,
+Mabuhay,2023,7,Leptospirosis,0,
+Olympog,2023,7,Leptospirosis,0,
+San Isidro,2023,7,Leptospirosis,0,
+San Jose,2023,7,Leptospirosis,0,
+Siguel,2023,7,Leptospirosis,0,
+Sinawal,2023,7,Leptospirosis,0,
+Tambler,2023,7,Leptospirosis,0,
+Tinagacan,2023,7,Leptospirosis,0,
+Upper Labay,2023,7,Leptospirosis,0,
+Apopong,2023,8,Leptospirosis,0,
+Baluan,2023,8,Leptospirosis,0,
+Batomelong,2023,8,Leptospirosis,0,
+Buayan,2023,8,Leptospirosis,0,
+Bula,2023,8,Leptospirosis,0,
+Calumpang,2023,8,Leptospirosis,0,
+City Heights,2023,8,Leptospirosis,0,
+Conel,2023,8,Leptospirosis,0,
+Dadiangas East,2023,8,Leptospirosis,0,
+Dadiangas North,2023,8,Leptospirosis,0,
+Dadiangas South,2023,8,Leptospirosis,0,
+Dadiangas West,2023,8,Leptospirosis,0,
+Fatima,2023,8,Leptospirosis,0,
+Katangawan,2023,8,Leptospirosis,0,
+Labangal,2023,8,Leptospirosis,0,
+Lagao,2023,8,Leptospirosis,0,
+Ligaya,2023,8,Leptospirosis,0,
+Mabuhay,2023,8,Leptospirosis,0,
+Olympog,2023,8,Leptospirosis,0,
+San Isidro,2023,8,Leptospirosis,0,
+San Jose,2023,8,Leptospirosis,0,
+Siguel,2023,8,Leptospirosis,0,
+Sinawal,2023,8,Leptospirosis,0,
+Tambler,2023,8,Leptospirosis,0,
+Tinagacan,2023,8,Leptospirosis,0,
+Upper Labay,2023,8,Leptospirosis,0,
+Apopong,2023,9,Leptospirosis,0,
+Baluan,2023,9,Leptospirosis,0,
+Batomelong,2023,9,Leptospirosis,0,
+Buayan,2023,9,Leptospirosis,0,
+Bula,2023,9,Leptospirosis,0,
+Calumpang,2023,9,Leptospirosis,0,
+City Heights,2023,9,Leptospirosis,0,
+Conel,2023,9,Leptospirosis,0,
+Dadiangas East,2023,9,Leptospirosis,0,
+Dadiangas North,2023,9,Leptospirosis,0,
+Dadiangas South,2023,9,Leptospirosis,0,
+Dadiangas West,2023,9,Leptospirosis,0,
+Fatima,2023,9,Leptospirosis,0,
+Katangawan,2023,9,Leptospirosis,0,
+Labangal,2023,9,Leptospirosis,0,
+Lagao,2023,9,Leptospirosis,0,
+Ligaya,2023,9,Leptospirosis,0,
+Mabuhay,2023,9,Leptospirosis,0,
+Olympog,2023,9,Leptospirosis,0,
+San Isidro,2023,9,Leptospirosis,0,
+San Jose,2023,9,Leptospirosis,0,
+Siguel,2023,9,Leptospirosis,0,
+Sinawal,2023,9,Leptospirosis,0,
+Tambler,2023,9,Leptospirosis,0,
+Tinagacan,2023,9,Leptospirosis,0,
+Upper Labay,2023,9,Leptospirosis,0,
+Apopong,2023,10,Leptospirosis,0,
+Baluan,2023,10,Leptospirosis,0,
+Batomelong,2023,10,Leptospirosis,0,
+Buayan,2023,10,Leptospirosis,0,
+Bula,2023,10,Leptospirosis,0,
+Calumpang,2023,10,Leptospirosis,0,
+City Heights,2023,10,Leptospirosis,0,
+Conel,2023,10,Leptospirosis,0,
+Dadiangas East,2023,10,Leptospirosis,0,
+Dadiangas North,2023,10,Leptospirosis,0,
+Dadiangas South,2023,10,Leptospirosis,0,
+Dadiangas West,2023,10,Leptospirosis,0,
+Fatima,2023,10,Leptospirosis,0,
+Katangawan,2023,10,Leptospirosis,0,
+Labangal,2023,10,Leptospirosis,0,
+Lagao,2023,10,Leptospirosis,0,
+Ligaya,2023,10,Leptospirosis,0,
+Mabuhay,2023,10,Leptospirosis,0,
+Olympog,2023,10,Leptospirosis,0,
+San Isidro,2023,10,Leptospirosis,0,
+San Jose,2023,10,Leptospirosis,0,
+Siguel,2023,10,Leptospirosis,0,
+Sinawal,2023,10,Leptospirosis,0,
+Tambler,2023,10,Leptospirosis,0,
+Tinagacan,2023,10,Leptospirosis,0,
+Upper Labay,2023,10,Leptospirosis,0,
+Apopong,2023,11,Leptospirosis,0,
+Baluan,2023,11,Leptospirosis,0,
+Batomelong,2023,11,Leptospirosis,0,
+Buayan,2023,11,Leptospirosis,0,
+Bula,2023,11,Leptospirosis,0,
+Calumpang,2023,11,Leptospirosis,0,
+City Heights,2023,11,Leptospirosis,0,
+Conel,2023,11,Leptospirosis,0,
+Dadiangas East,2023,11,Leptospirosis,0,
+Dadiangas North,2023,11,Leptospirosis,0,
+Dadiangas South,2023,11,Leptospirosis,0,
+Dadiangas West,2023,11,Leptospirosis,0,
+Fatima,2023,11,Leptospirosis,0,
+Katangawan,2023,11,Leptospirosis,0,
+Labangal,2023,11,Leptospirosis,0,
+Lagao,2023,11,Leptospirosis,0,
+Ligaya,2023,11,Leptospirosis,0,
+Mabuhay,2023,11,Leptospirosis,0,
+Olympog,2023,11,Leptospirosis,0,
+San Isidro,2023,11,Leptospirosis,0,
+San Jose,2023,11,Leptospirosis,0,
+Siguel,2023,11,Leptospirosis,0,
+Sinawal,2023,11,Leptospirosis,0,
+Tambler,2023,11,Leptospirosis,0,
+Tinagacan,2023,11,Leptospirosis,0,
+Upper Labay,2023,11,Leptospirosis,0,
+Apopong,2023,12,Leptospirosis,0,
+Baluan,2023,12,Leptospirosis,0,
+Batomelong,2023,12,Leptospirosis,0,
+Buayan,2023,12,Leptospirosis,0,
+Bula,2023,12,Leptospirosis,0,
+Calumpang,2023,12,Leptospirosis,0,
+City Heights,2023,12,Leptospirosis,0,
+Conel,2023,12,Leptospirosis,0,
+Dadiangas East,2023,12,Leptospirosis,0,
+Dadiangas North,2023,12,Leptospirosis,0,
+Dadiangas South,2023,12,Leptospirosis,0,
+Dadiangas West,2023,12,Leptospirosis,0,
+Fatima,2023,12,Leptospirosis,0,
+Katangawan,2023,12,Leptospirosis,0,
+Labangal,2023,12,Leptospirosis,0,
+Lagao,2023,12,Leptospirosis,0,
+Ligaya,2023,12,Leptospirosis,0,
+Mabuhay,2023,12,Leptospirosis,0,
+Olympog,2023,12,Leptospirosis,0,
+San Isidro,2023,12,Leptospirosis,0,
+San Jose,2023,12,Leptospirosis,0,
+Siguel,2023,12,Leptospirosis,0,
+Sinawal,2023,12,Leptospirosis,0,
+Tambler,2023,12,Leptospirosis,0,
+Tinagacan,2023,12,Leptospirosis,0,
+Upper Labay,2023,12,Leptospirosis,0,
+Apopong,2024,1,Leptospirosis,0,
+Baluan,2024,1,Leptospirosis,0,
+Batomelong,2024,1,Leptospirosis,0,
+Buayan,2024,1,Leptospirosis,0,
+Bula,2024,1,Leptospirosis,0,
+Calumpang,2024,1,Leptospirosis,0,
+City Heights,2024,1,Leptospirosis,0,
+Conel,2024,1,Leptospirosis,0,
+Dadiangas East,2024,1,Leptospirosis,0,
+Dadiangas North,2024,1,Leptospirosis,0,
+Dadiangas South,2024,1,Leptospirosis,0,
+Dadiangas West,2024,1,Leptospirosis,0,
+Fatima,2024,1,Leptospirosis,0,
+Katangawan,2024,1,Leptospirosis,0,
+Labangal,2024,1,Leptospirosis,0,
+Lagao,2024,1,Leptospirosis,0,
+Ligaya,2024,1,Leptospirosis,0,
+Mabuhay,2024,1,Leptospirosis,0,
+Olympog,2024,1,Leptospirosis,0,
+San Isidro,2024,1,Leptospirosis,0,
+San Jose,2024,1,Leptospirosis,0,
+Siguel,2024,1,Leptospirosis,0,
+Sinawal,2024,1,Leptospirosis,0,
+Tambler,2024,1,Leptospirosis,0,
+Tinagacan,2024,1,Leptospirosis,0,
+Upper Labay,2024,1,Leptospirosis,0,
+Apopong,2024,2,Leptospirosis,0,
+Baluan,2024,2,Leptospirosis,0,
+Batomelong,2024,2,Leptospirosis,0,
+Buayan,2024,2,Leptospirosis,0,
+Bula,2024,2,Leptospirosis,0,
+Calumpang,2024,2,Leptospirosis,0,
+City Heights,2024,2,Leptospirosis,0,
+Conel,2024,2,Leptospirosis,0,
+Dadiangas East,2024,2,Leptospirosis,0,
+Dadiangas North,2024,2,Leptospirosis,0,
+Dadiangas South,2024,2,Leptospirosis,0,
+Dadiangas West,2024,2,Leptospirosis,0,
+Fatima,2024,2,Leptospirosis,0,
+Katangawan,2024,2,Leptospirosis,0,
+Labangal,2024,2,Leptospirosis,0,
+Lagao,2024,2,Leptospirosis,0,
+Ligaya,2024,2,Leptospirosis,0,
+Mabuhay,2024,2,Leptospirosis,0,
+Olympog,2024,2,Leptospirosis,0,
+San Isidro,2024,2,Leptospirosis,0,
+San Jose,2024,2,Leptospirosis,0,
+Siguel,2024,2,Leptospirosis,0,
+Sinawal,2024,2,Leptospirosis,0,
+Tambler,2024,2,Leptospirosis,0,
+Tinagacan,2024,2,Leptospirosis,0,
+Upper Labay,2024,2,Leptospirosis,0,
+Apopong,2024,3,Leptospirosis,0,
+Baluan,2024,3,Leptospirosis,0,
+Batomelong,2024,3,Leptospirosis,0,
+Buayan,2024,3,Leptospirosis,0,
+Bula,2024,3,Leptospirosis,0,
+Calumpang,2024,3,Leptospirosis,0,
+City Heights,2024,3,Leptospirosis,0,
+Conel,2024,3,Leptospirosis,0,
+Dadiangas East,2024,3,Leptospirosis,0,
+Dadiangas North,2024,3,Leptospirosis,0,
+Dadiangas South,2024,3,Leptospirosis,1,
+Dadiangas West,2024,3,Leptospirosis,0,
+Fatima,2024,3,Leptospirosis,0,
+Katangawan,2024,3,Leptospirosis,0,
+Labangal,2024,3,Leptospirosis,0,
+Lagao,2024,3,Leptospirosis,0,
+Ligaya,2024,3,Leptospirosis,0,
+Mabuhay,2024,3,Leptospirosis,0,
+Olympog,2024,3,Leptospirosis,0,
+San Isidro,2024,3,Leptospirosis,0,
+San Jose,2024,3,Leptospirosis,0,
+Siguel,2024,3,Leptospirosis,0,
+Sinawal,2024,3,Leptospirosis,0,
+Tambler,2024,3,Leptospirosis,0,
+Tinagacan,2024,3,Leptospirosis,0,
+Upper Labay,2024,3,Leptospirosis,0,
+Apopong,2024,4,Leptospirosis,0,
+Baluan,2024,4,Leptospirosis,0,
+Batomelong,2024,4,Leptospirosis,0,
+Buayan,2024,4,Leptospirosis,0,
+Bula,2024,4,Leptospirosis,0,
+Calumpang,2024,4,Leptospirosis,0,
+City Heights,2024,4,Leptospirosis,0,
+Conel,2024,4,Leptospirosis,0,
+Dadiangas East,2024,4,Leptospirosis,0,
+Dadiangas North,2024,4,Leptospirosis,0,
+Dadiangas South,2024,4,Leptospirosis,0,
+Dadiangas West,2024,4,Leptospirosis,0,
+Fatima,2024,4,Leptospirosis,0,
+Katangawan,2024,4,Leptospirosis,0,
+Labangal,2024,4,Leptospirosis,0,
+Lagao,2024,4,Leptospirosis,0,
+Ligaya,2024,4,Leptospirosis,0,
+Mabuhay,2024,4,Leptospirosis,0,
+Olympog,2024,4,Leptospirosis,0,
+San Isidro,2024,4,Leptospirosis,0,
+San Jose,2024,4,Leptospirosis,0,
+Siguel,2024,4,Leptospirosis,0,
+Sinawal,2024,4,Leptospirosis,0,
+Tambler,2024,4,Leptospirosis,0,
+Tinagacan,2024,4,Leptospirosis,0,
+Upper Labay,2024,4,Leptospirosis,0,
+Apopong,2024,5,Leptospirosis,0,
+Baluan,2024,5,Leptospirosis,0,
+Batomelong,2024,5,Leptospirosis,0,
+Buayan,2024,5,Leptospirosis,0,
+Bula,2024,5,Leptospirosis,0,
+Calumpang,2024,5,Leptospirosis,0,
+City Heights,2024,5,Leptospirosis,0,
+Conel,2024,5,Leptospirosis,0,
+Dadiangas East,2024,5,Leptospirosis,0,
+Dadiangas North,2024,5,Leptospirosis,0,
+Dadiangas South,2024,5,Leptospirosis,0,
+Dadiangas West,2024,5,Leptospirosis,0,
+Fatima,2024,5,Leptospirosis,0,
+Katangawan,2024,5,Leptospirosis,0,
+Labangal,2024,5,Leptospirosis,0,
+Lagao,2024,5,Leptospirosis,0,
+Ligaya,2024,5,Leptospirosis,0,
+Mabuhay,2024,5,Leptospirosis,0,
+Olympog,2024,5,Leptospirosis,0,
+San Isidro,2024,5,Leptospirosis,0,
+San Jose,2024,5,Leptospirosis,0,
+Siguel,2024,5,Leptospirosis,0,
+Sinawal,2024,5,Leptospirosis,0,
+Tambler,2024,5,Leptospirosis,0,
+Tinagacan,2024,5,Leptospirosis,0,
+Upper Labay,2024,5,Leptospirosis,0,
+Apopong,2024,6,Leptospirosis,0,
+Baluan,2024,6,Leptospirosis,0,
+Batomelong,2024,6,Leptospirosis,0,
+Buayan,2024,6,Leptospirosis,1,
+Bula,2024,6,Leptospirosis,0,
+Calumpang,2024,6,Leptospirosis,0,
+City Heights,2024,6,Leptospirosis,0,
+Conel,2024,6,Leptospirosis,0,
+Dadiangas East,2024,6,Leptospirosis,0,
+Dadiangas North,2024,6,Leptospirosis,0,
+Dadiangas South,2024,6,Leptospirosis,0,
+Dadiangas West,2024,6,Leptospirosis,1,
+Fatima,2024,6,Leptospirosis,0,
+Katangawan,2024,6,Leptospirosis,0,
+Labangal,2024,6,Leptospirosis,0,
+Lagao,2024,6,Leptospirosis,0,
+Ligaya,2024,6,Leptospirosis,0,
+Mabuhay,2024,6,Leptospirosis,0,
+Olympog,2024,6,Leptospirosis,0,
+San Isidro,2024,6,Leptospirosis,1,
+San Jose,2024,6,Leptospirosis,0,
+Siguel,2024,6,Leptospirosis,1,
+Sinawal,2024,6,Leptospirosis,0,
+Tambler,2024,6,Leptospirosis,0,
+Tinagacan,2024,6,Leptospirosis,0,
+Upper Labay,2024,6,Leptospirosis,0,
+Apopong,2024,7,Leptospirosis,0,
+Baluan,2024,7,Leptospirosis,0,
+Batomelong,2024,7,Leptospirosis,0,
+Buayan,2024,7,Leptospirosis,0,
+Bula,2024,7,Leptospirosis,0,
+Calumpang,2024,7,Leptospirosis,0,
+City Heights,2024,7,Leptospirosis,0,
+Conel,2024,7,Leptospirosis,0,
+Dadiangas East,2024,7,Leptospirosis,0,
+Dadiangas North,2024,7,Leptospirosis,0,
+Dadiangas South,2024,7,Leptospirosis,1,
+Dadiangas West,2024,7,Leptospirosis,0,
+Fatima,2024,7,Leptospirosis,0,
+Katangawan,2024,7,Leptospirosis,0,
+Labangal,2024,7,Leptospirosis,0,
+Lagao,2024,7,Leptospirosis,0,
+Ligaya,2024,7,Leptospirosis,0,
+Mabuhay,2024,7,Leptospirosis,0,
+Olympog,2024,7,Leptospirosis,0,
+San Isidro,2024,7,Leptospirosis,0,
+San Jose,2024,7,Leptospirosis,0,
+Siguel,2024,7,Leptospirosis,0,
+Sinawal,2024,7,Leptospirosis,0,
+Tambler,2024,7,Leptospirosis,0,
+Tinagacan,2024,7,Leptospirosis,0,
+Upper Labay,2024,7,Leptospirosis,0,
+Apopong,2024,8,Leptospirosis,0,
+Baluan,2024,8,Leptospirosis,0,
+Batomelong,2024,8,Leptospirosis,0,
+Buayan,2024,8,Leptospirosis,0,
+Bula,2024,8,Leptospirosis,2,
+Calumpang,2024,8,Leptospirosis,0,
+City Heights,2024,8,Leptospirosis,0,
+Conel,2024,8,Leptospirosis,0,
+Dadiangas East,2024,8,Leptospirosis,0,
+Dadiangas North,2024,8,Leptospirosis,0,
+Dadiangas South,2024,8,Leptospirosis,0,
+Dadiangas West,2024,8,Leptospirosis,0,
+Fatima,2024,8,Leptospirosis,0,
+Katangawan,2024,8,Leptospirosis,0,
+Labangal,2024,8,Leptospirosis,0,
+Lagao,2024,8,Leptospirosis,0,
+Ligaya,2024,8,Leptospirosis,0,
+Mabuhay,2024,8,Leptospirosis,0,
+Olympog,2024,8,Leptospirosis,0,
+San Isidro,2024,8,Leptospirosis,0,
+San Jose,2024,8,Leptospirosis,0,
+Siguel,2024,8,Leptospirosis,0,
+Sinawal,2024,8,Leptospirosis,0,
+Tambler,2024,8,Leptospirosis,0,
+Tinagacan,2024,8,Leptospirosis,0,
+Upper Labay,2024,8,Leptospirosis,0,
+Apopong,2024,9,Leptospirosis,0,
+Baluan,2024,9,Leptospirosis,0,
+Batomelong,2024,9,Leptospirosis,0,
+Buayan,2024,9,Leptospirosis,0,
+Bula,2024,9,Leptospirosis,0,
+Calumpang,2024,9,Leptospirosis,0,
+City Heights,2024,9,Leptospirosis,0,
+Conel,2024,9,Leptospirosis,0,
+Dadiangas East,2024,9,Leptospirosis,0,
+Dadiangas North,2024,9,Leptospirosis,0,
+Dadiangas South,2024,9,Leptospirosis,1,
+Dadiangas West,2024,9,Leptospirosis,0,
+Fatima,2024,9,Leptospirosis,0,
+Katangawan,2024,9,Leptospirosis,0,
+Labangal,2024,9,Leptospirosis,0,
+Lagao,2024,9,Leptospirosis,0,
+Ligaya,2024,9,Leptospirosis,0,
+Mabuhay,2024,9,Leptospirosis,0,
+Olympog,2024,9,Leptospirosis,0,
+San Isidro,2024,9,Leptospirosis,0,
+San Jose,2024,9,Leptospirosis,0,
+Siguel,2024,9,Leptospirosis,0,
+Sinawal,2024,9,Leptospirosis,0,
+Tambler,2024,9,Leptospirosis,0,
+Tinagacan,2024,9,Leptospirosis,0,
+Upper Labay,2024,9,Leptospirosis,0,
+Apopong,2024,10,Leptospirosis,0,
+Baluan,2024,10,Leptospirosis,0,
+Batomelong,2024,10,Leptospirosis,0,
+Buayan,2024,10,Leptospirosis,0,
+Bula,2024,10,Leptospirosis,2,
+Calumpang,2024,10,Leptospirosis,0,
+City Heights,2024,10,Leptospirosis,0,
+Conel,2024,10,Leptospirosis,0,
+Dadiangas East,2024,10,Leptospirosis,0,
+Dadiangas North,2024,10,Leptospirosis,0,
+Dadiangas South,2024,10,Leptospirosis,0,
+Dadiangas West,2024,10,Leptospirosis,0,
+Fatima,2024,10,Leptospirosis,0,
+Katangawan,2024,10,Leptospirosis,0,
+Labangal,2024,10,Leptospirosis,0,
+Lagao,2024,10,Leptospirosis,0,
+Ligaya,2024,10,Leptospirosis,0,
+Mabuhay,2024,10,Leptospirosis,0,
+Olympog,2024,10,Leptospirosis,0,
+San Isidro,2024,10,Leptospirosis,0,
+San Jose,2024,10,Leptospirosis,0,
+Siguel,2024,10,Leptospirosis,0,
+Sinawal,2024,10,Leptospirosis,0,
+Tambler,2024,10,Leptospirosis,0,
+Tinagacan,2024,10,Leptospirosis,0,
+Upper Labay,2024,10,Leptospirosis,0,
+Apopong,2024,11,Leptospirosis,0,
+Baluan,2024,11,Leptospirosis,0,
+Batomelong,2024,11,Leptospirosis,0,
+Buayan,2024,11,Leptospirosis,0,
+Bula,2024,11,Leptospirosis,0,
+Calumpang,2024,11,Leptospirosis,0,
+City Heights,2024,11,Leptospirosis,0,
+Conel,2024,11,Leptospirosis,0,
+Dadiangas East,2024,11,Leptospirosis,0,
+Dadiangas North,2024,11,Leptospirosis,0,
+Dadiangas South,2024,11,Leptospirosis,0,
+Dadiangas West,2024,11,Leptospirosis,0,
+Fatima,2024,11,Leptospirosis,0,
+Katangawan,2024,11,Leptospirosis,0,
+Labangal,2024,11,Leptospirosis,0,
+Lagao,2024,11,Leptospirosis,0,
+Ligaya,2024,11,Leptospirosis,0,
+Mabuhay,2024,11,Leptospirosis,0,
+Olympog,2024,11,Leptospirosis,0,
+San Isidro,2024,11,Leptospirosis,0,
+San Jose,2024,11,Leptospirosis,0,
+Siguel,2024,11,Leptospirosis,0,
+Sinawal,2024,11,Leptospirosis,0,
+Tambler,2024,11,Leptospirosis,0,
+Tinagacan,2024,11,Leptospirosis,0,
+Upper Labay,2024,11,Leptospirosis,0,
+Apopong,2024,12,Leptospirosis,0,
+Baluan,2024,12,Leptospirosis,0,
+Batomelong,2024,12,Leptospirosis,0,
+Buayan,2024,12,Leptospirosis,0,
+Bula,2024,12,Leptospirosis,0,
+Calumpang,2024,12,Leptospirosis,0,
+City Heights,2024,12,Leptospirosis,0,
+Conel,2024,12,Leptospirosis,0,
+Dadiangas East,2024,12,Leptospirosis,0,
+Dadiangas North,2024,12,Leptospirosis,0,
+Dadiangas South,2024,12,Leptospirosis,0,
+Dadiangas West,2024,12,Leptospirosis,0,
+Fatima,2024,12,Leptospirosis,0,
+Katangawan,2024,12,Leptospirosis,0,
+Labangal,2024,12,Leptospirosis,0,
+Lagao,2024,12,Leptospirosis,0,
+Ligaya,2024,12,Leptospirosis,0,
+Mabuhay,2024,12,Leptospirosis,0,
+Olympog,2024,12,Leptospirosis,0,
+San Isidro,2024,12,Leptospirosis,0,
+San Jose,2024,12,Leptospirosis,0,
+Siguel,2024,12,Leptospirosis,0,
+Sinawal,2024,12,Leptospirosis,0,
+Tambler,2024,12,Leptospirosis,0,
+Tinagacan,2024,12,Leptospirosis,0,
+Upper Labay,2024,12,Leptospirosis,0,
+Apopong,2025,1,Leptospirosis,0,
+Baluan,2025,1,Leptospirosis,0,
+Batomelong,2025,1,Leptospirosis,0,
+Buayan,2025,1,Leptospirosis,0,
+Bula,2025,1,Leptospirosis,0,
+Calumpang,2025,1,Leptospirosis,0,
+City Heights,2025,1,Leptospirosis,0,
+Conel,2025,1,Leptospirosis,0,
+Dadiangas East,2025,1,Leptospirosis,0,
+Dadiangas North,2025,1,Leptospirosis,0,
+Dadiangas South,2025,1,Leptospirosis,0,
+Dadiangas West,2025,1,Leptospirosis,0,
+Fatima,2025,1,Leptospirosis,0,
+Katangawan,2025,1,Leptospirosis,0,
+Labangal,2025,1,Leptospirosis,0,
+Lagao,2025,1,Leptospirosis,0,
+Ligaya,2025,1,Leptospirosis,0,
+Mabuhay,2025,1,Leptospirosis,0,
+Olympog,2025,1,Leptospirosis,0,
+San Isidro,2025,1,Leptospirosis,0,
+San Jose,2025,1,Leptospirosis,0,
+Siguel,2025,1,Leptospirosis,0,
+Sinawal,2025,1,Leptospirosis,0,
+Tambler,2025,1,Leptospirosis,0,
+Tinagacan,2025,1,Leptospirosis,0,
+Upper Labay,2025,1,Leptospirosis,0,
+Apopong,2025,2,Leptospirosis,0,
+Baluan,2025,2,Leptospirosis,0,
+Batomelong,2025,2,Leptospirosis,0,
+Buayan,2025,2,Leptospirosis,1,
+Bula,2025,2,Leptospirosis,0,
+Calumpang,2025,2,Leptospirosis,0,
+City Heights,2025,2,Leptospirosis,0,
+Conel,2025,2,Leptospirosis,0,
+Dadiangas East,2025,2,Leptospirosis,0,
+Dadiangas North,2025,2,Leptospirosis,0,
+Dadiangas South,2025,2,Leptospirosis,0,
+Dadiangas West,2025,2,Leptospirosis,0,
+Fatima,2025,2,Leptospirosis,0,
+Katangawan,2025,2,Leptospirosis,0,
+Labangal,2025,2,Leptospirosis,0,
+Lagao,2025,2,Leptospirosis,0,
+Ligaya,2025,2,Leptospirosis,0,
+Mabuhay,2025,2,Leptospirosis,0,
+Olympog,2025,2,Leptospirosis,0,
+San Isidro,2025,2,Leptospirosis,0,
+San Jose,2025,2,Leptospirosis,0,
+Siguel,2025,2,Leptospirosis,0,
+Sinawal,2025,2,Leptospirosis,0,
+Tambler,2025,2,Leptospirosis,0,
+Tinagacan,2025,2,Leptospirosis,0,
+Upper Labay,2025,2,Leptospirosis,0,
+Apopong,2025,3,Leptospirosis,0,
+Baluan,2025,3,Leptospirosis,0,
+Batomelong,2025,3,Leptospirosis,0,
+Buayan,2025,3,Leptospirosis,0,
+Bula,2025,3,Leptospirosis,0,
+Calumpang,2025,3,Leptospirosis,0,
+City Heights,2025,3,Leptospirosis,0,
+Conel,2025,3,Leptospirosis,0,
+Dadiangas East,2025,3,Leptospirosis,0,
+Dadiangas North,2025,3,Leptospirosis,0,
+Dadiangas South,2025,3,Leptospirosis,0,
+Dadiangas West,2025,3,Leptospirosis,0,
+Fatima,2025,3,Leptospirosis,0,
+Katangawan,2025,3,Leptospirosis,0,
+Labangal,2025,3,Leptospirosis,0,
+Lagao,2025,3,Leptospirosis,0,
+Ligaya,2025,3,Leptospirosis,0,
+Mabuhay,2025,3,Leptospirosis,0,
+Olympog,2025,3,Leptospirosis,0,
+San Isidro,2025,3,Leptospirosis,0,
+San Jose,2025,3,Leptospirosis,0,
+Siguel,2025,3,Leptospirosis,0,
+Sinawal,2025,3,Leptospirosis,0,
+Tambler,2025,3,Leptospirosis,0,
+Tinagacan,2025,3,Leptospirosis,0,
+Upper Labay,2025,3,Leptospirosis,0,
+Apopong,2025,4,Leptospirosis,0,
+Baluan,2025,4,Leptospirosis,0,
+Batomelong,2025,4,Leptospirosis,0,
+Buayan,2025,4,Leptospirosis,0,
+Bula,2025,4,Leptospirosis,0,
+Calumpang,2025,4,Leptospirosis,0,
+City Heights,2025,4,Leptospirosis,0,
+Conel,2025,4,Leptospirosis,0,
+Dadiangas East,2025,4,Leptospirosis,0,
+Dadiangas North,2025,4,Leptospirosis,0,
+Dadiangas South,2025,4,Leptospirosis,0,
+Dadiangas West,2025,4,Leptospirosis,0,
+Fatima,2025,4,Leptospirosis,0,
+Katangawan,2025,4,Leptospirosis,0,
+Labangal,2025,4,Leptospirosis,0,
+Lagao,2025,4,Leptospirosis,0,
+Ligaya,2025,4,Leptospirosis,0,
+Mabuhay,2025,4,Leptospirosis,0,
+Olympog,2025,4,Leptospirosis,0,
+San Isidro,2025,4,Leptospirosis,0,
+San Jose,2025,4,Leptospirosis,0,
+Siguel,2025,4,Leptospirosis,0,
+Sinawal,2025,4,Leptospirosis,0,
+Tambler,2025,4,Leptospirosis,0,
+Tinagacan,2025,4,Leptospirosis,0,
+Upper Labay,2025,4,Leptospirosis,0,
+Apopong,2025,5,Leptospirosis,0,
+Baluan,2025,5,Leptospirosis,0,
+Batomelong,2025,5,Leptospirosis,0,
+Buayan,2025,5,Leptospirosis,0,
+Bula,2025,5,Leptospirosis,2,
+Calumpang,2025,5,Leptospirosis,0,
+City Heights,2025,5,Leptospirosis,0,
+Conel,2025,5,Leptospirosis,0,
+Dadiangas East,2025,5,Leptospirosis,0,
+Dadiangas North,2025,5,Leptospirosis,0,
+Dadiangas South,2025,5,Leptospirosis,0,
+Dadiangas West,2025,5,Leptospirosis,0,
+Fatima,2025,5,Leptospirosis,0,
+Katangawan,2025,5,Leptospirosis,0,
+Labangal,2025,5,Leptospirosis,0,
+Lagao,2025,5,Leptospirosis,0,
+Ligaya,2025,5,Leptospirosis,0,
+Mabuhay,2025,5,Leptospirosis,0,
+Olympog,2025,5,Leptospirosis,0,
+San Isidro,2025,5,Leptospirosis,0,
+San Jose,2025,5,Leptospirosis,0,
+Siguel,2025,5,Leptospirosis,0,
+Sinawal,2025,5,Leptospirosis,0,
+Tambler,2025,5,Leptospirosis,0,
+Tinagacan,2025,5,Leptospirosis,0,
+Upper Labay,2025,5,Leptospirosis,0,
+Apopong,2025,6,Leptospirosis,0,
+Baluan,2025,6,Leptospirosis,0,
+Batomelong,2025,6,Leptospirosis,0,
+Buayan,2025,6,Leptospirosis,0,
+Bula,2025,6,Leptospirosis,0,
+Calumpang,2025,6,Leptospirosis,0,
+City Heights,2025,6,Leptospirosis,0,
+Conel,2025,6,Leptospirosis,0,
+Dadiangas East,2025,6,Leptospirosis,0,
+Dadiangas North,2025,6,Leptospirosis,0,
+Dadiangas South,2025,6,Leptospirosis,0,
+Dadiangas West,2025,6,Leptospirosis,0,
+Fatima,2025,6,Leptospirosis,0,
+Katangawan,2025,6,Leptospirosis,0,
+Labangal,2025,6,Leptospirosis,0,
+Lagao,2025,6,Leptospirosis,1,
+Ligaya,2025,6,Leptospirosis,1,
+Mabuhay,2025,6,Leptospirosis,0,
+Olympog,2025,6,Leptospirosis,0,
+San Isidro,2025,6,Leptospirosis,0,
+San Jose,2025,6,Leptospirosis,0,
+Siguel,2025,6,Leptospirosis,0,
+Sinawal,2025,6,Leptospirosis,0,
+Tambler,2025,6,Leptospirosis,0,
+Tinagacan,2025,6,Leptospirosis,0,
+Upper Labay,2025,6,Leptospirosis,0,
+Apopong,2025,7,Leptospirosis,0,
+Baluan,2025,7,Leptospirosis,0,
+Batomelong,2025,7,Leptospirosis,0,
+Buayan,2025,7,Leptospirosis,1,
+Bula,2025,7,Leptospirosis,0,
+Calumpang,2025,7,Leptospirosis,0,
+City Heights,2025,7,Leptospirosis,0,
+Conel,2025,7,Leptospirosis,0,
+Dadiangas East,2025,7,Leptospirosis,0,
+Dadiangas North,2025,7,Leptospirosis,0,
+Dadiangas South,2025,7,Leptospirosis,0,
+Dadiangas West,2025,7,Leptospirosis,0,
+Fatima,2025,7,Leptospirosis,0,
+Katangawan,2025,7,Leptospirosis,0,
+Labangal,2025,7,Leptospirosis,0,
+Lagao,2025,7,Leptospirosis,0,
+Ligaya,2025,7,Leptospirosis,0,
+Mabuhay,2025,7,Leptospirosis,0,
+Olympog,2025,7,Leptospirosis,1,
+San Isidro,2025,7,Leptospirosis,0,
+San Jose,2025,7,Leptospirosis,0,
+Siguel,2025,7,Leptospirosis,0,
+Sinawal,2025,7,Leptospirosis,0,
+Tambler,2025,7,Leptospirosis,0,
+Tinagacan,2025,7,Leptospirosis,0,
+Upper Labay,2025,7,Leptospirosis,0,
+Apopong,2025,8,Leptospirosis,0,
+Baluan,2025,8,Leptospirosis,0,
+Batomelong,2025,8,Leptospirosis,0,
+Buayan,2025,8,Leptospirosis,0,
+Bula,2025,8,Leptospirosis,0,
+Calumpang,2025,8,Leptospirosis,0,
+City Heights,2025,8,Leptospirosis,0,
+Conel,2025,8,Leptospirosis,0,
+Dadiangas East,2025,8,Leptospirosis,0,
+Dadiangas North,2025,8,Leptospirosis,0,
+Dadiangas South,2025,8,Leptospirosis,0,
+Dadiangas West,2025,8,Leptospirosis,0,
+Fatima,2025,8,Leptospirosis,0,
+Katangawan,2025,8,Leptospirosis,0,
+Labangal,2025,8,Leptospirosis,0,
+Lagao,2025,8,Leptospirosis,0,
+Ligaya,2025,8,Leptospirosis,0,
+Mabuhay,2025,8,Leptospirosis,0,
+Olympog,2025,8,Leptospirosis,0,
+San Isidro,2025,8,Leptospirosis,0,
+San Jose,2025,8,Leptospirosis,0,
+Siguel,2025,8,Leptospirosis,0,
+Sinawal,2025,8,Leptospirosis,0,
+Tambler,2025,8,Leptospirosis,0,
+Tinagacan,2025,8,Leptospirosis,0,
+Upper Labay,2025,8,Leptospirosis,0,
+Apopong,2025,9,Leptospirosis,0,
+Baluan,2025,9,Leptospirosis,0,
+Batomelong,2025,9,Leptospirosis,0,
+Buayan,2025,9,Leptospirosis,0,
+Bula,2025,9,Leptospirosis,0,
+Calumpang,2025,9,Leptospirosis,0,
+City Heights,2025,9,Leptospirosis,0,
+Conel,2025,9,Leptospirosis,0,
+Dadiangas East,2025,9,Leptospirosis,0,
+Dadiangas North,2025,9,Leptospirosis,0,
+Dadiangas South,2025,9,Leptospirosis,0,
+Dadiangas West,2025,9,Leptospirosis,0,
+Fatima,2025,9,Leptospirosis,0,
+Katangawan,2025,9,Leptospirosis,0,
+Labangal,2025,9,Leptospirosis,1,
+Lagao,2025,9,Leptospirosis,0,
+Ligaya,2025,9,Leptospirosis,0,
+Mabuhay,2025,9,Leptospirosis,0,
+Olympog,2025,9,Leptospirosis,0,
+San Isidro,2025,9,Leptospirosis,0,
+San Jose,2025,9,Leptospirosis,0,
+Siguel,2025,9,Leptospirosis,0,
+Sinawal,2025,9,Leptospirosis,0,
+Tambler,2025,9,Leptospirosis,1,
+Tinagacan,2025,9,Leptospirosis,0,
+Upper Labay,2025,9,Leptospirosis,0,
+Apopong,2025,10,Leptospirosis,0,
+Baluan,2025,10,Leptospirosis,0,
+Batomelong,2025,10,Leptospirosis,0,
+Buayan,2025,10,Leptospirosis,0,
+Bula,2025,10,Leptospirosis,0,
+Calumpang,2025,10,Leptospirosis,0,
+City Heights,2025,10,Leptospirosis,0,
+Conel,2025,10,Leptospirosis,0,
+Dadiangas East,2025,10,Leptospirosis,0,
+Dadiangas North,2025,10,Leptospirosis,0,
+Dadiangas South,2025,10,Leptospirosis,0,
+Dadiangas West,2025,10,Leptospirosis,0,
+Fatima,2025,10,Leptospirosis,0,
+Katangawan,2025,10,Leptospirosis,0,
+Labangal,2025,10,Leptospirosis,0,
+Lagao,2025,10,Leptospirosis,0,
+Ligaya,2025,10,Leptospirosis,0,
+Mabuhay,2025,10,Leptospirosis,0,
+Olympog,2025,10,Leptospirosis,1,
+San Isidro,2025,10,Leptospirosis,0,
+San Jose,2025,10,Leptospirosis,0,
+Siguel,2025,10,Leptospirosis,0,
+Sinawal,2025,10,Leptospirosis,0,
+Tambler,2025,10,Leptospirosis,0,
+Tinagacan,2025,10,Leptospirosis,0,
+Upper Labay,2025,10,Leptospirosis,0,
+Apopong,2025,11,Leptospirosis,1,
+Baluan,2025,11,Leptospirosis,0,
+Batomelong,2025,11,Leptospirosis,0,
+Buayan,2025,11,Leptospirosis,0,
+Bula,2025,11,Leptospirosis,0,
+Calumpang,2025,11,Leptospirosis,0,
+City Heights,2025,11,Leptospirosis,0,
+Conel,2025,11,Leptospirosis,0,
+Dadiangas East,2025,11,Leptospirosis,0,
+Dadiangas North,2025,11,Leptospirosis,0,
+Dadiangas South,2025,11,Leptospirosis,0,
+Dadiangas West,2025,11,Leptospirosis,0,
+Fatima,2025,11,Leptospirosis,0,
+Katangawan,2025,11,Leptospirosis,0,
+Labangal,2025,11,Leptospirosis,0,
+Lagao,2025,11,Leptospirosis,0,
+Ligaya,2025,11,Leptospirosis,0,
+Mabuhay,2025,11,Leptospirosis,0,
+Olympog,2025,11,Leptospirosis,0,
+San Isidro,2025,11,Leptospirosis,0,
+San Jose,2025,11,Leptospirosis,0,
+Siguel,2025,11,Leptospirosis,0,
+Sinawal,2025,11,Leptospirosis,0,
+Tambler,2025,11,Leptospirosis,0,
+Tinagacan,2025,11,Leptospirosis,0,
+Upper Labay,2025,11,Leptospirosis,0,
+Apopong,2025,12,Leptospirosis,0,
+Baluan,2025,12,Leptospirosis,0,
+Batomelong,2025,12,Leptospirosis,0,
+Buayan,2025,12,Leptospirosis,0,
+Bula,2025,12,Leptospirosis,0,
+Calumpang,2025,12,Leptospirosis,0,
+City Heights,2025,12,Leptospirosis,0,
+Conel,2025,12,Leptospirosis,0,
+Dadiangas East,2025,12,Leptospirosis,0,
+Dadiangas North,2025,12,Leptospirosis,0,
+Dadiangas South,2025,12,Leptospirosis,0,
+Dadiangas West,2025,12,Leptospirosis,0,
+Fatima,2025,12,Leptospirosis,0,
+Katangawan,2025,12,Leptospirosis,0,
+Labangal,2025,12,Leptospirosis,0,
+Lagao,2025,12,Leptospirosis,0,
+Ligaya,2025,12,Leptospirosis,0,
+Mabuhay,2025,12,Leptospirosis,0,
+Olympog,2025,12,Leptospirosis,0,
+San Isidro,2025,12,Leptospirosis,0,
+San Jose,2025,12,Leptospirosis,0,
+Siguel,2025,12,Leptospirosis,0,
+Sinawal,2025,12,Leptospirosis,0,
+Tambler,2025,12,Leptospirosis,0,
+Tinagacan,2025,12,Leptospirosis,0,
+Upper Labay,2025,12,Leptospirosis,0,
+Apopong,2026,1,Leptospirosis,0,
+Baluan,2026,1,Leptospirosis,0,
+Batomelong,2026,1,Leptospirosis,0,
+Buayan,2026,1,Leptospirosis,0,
+Bula,2026,1,Leptospirosis,0,
+Calumpang,2026,1,Leptospirosis,0,
+City Heights,2026,1,Leptospirosis,0,
+Conel,2026,1,Leptospirosis,0,
+Dadiangas East,2026,1,Leptospirosis,0,
+Dadiangas North,2026,1,Leptospirosis,0,
+Dadiangas South,2026,1,Leptospirosis,0,
+Dadiangas West,2026,1,Leptospirosis,0,
+Fatima,2026,1,Leptospirosis,0,
+Katangawan,2026,1,Leptospirosis,0,
+Labangal,2026,1,Leptospirosis,0,
+Lagao,2026,1,Leptospirosis,0,
+Ligaya,2026,1,Leptospirosis,0,
+Mabuhay,2026,1,Leptospirosis,0,
+Olympog,2026,1,Leptospirosis,0,
+San Isidro,2026,1,Leptospirosis,0,
+San Jose,2026,1,Leptospirosis,0,
+Siguel,2026,1,Leptospirosis,0,
+Sinawal,2026,1,Leptospirosis,0,
+Tambler,2026,1,Leptospirosis,0,
+Tinagacan,2026,1,Leptospirosis,0,
+Upper Labay,2026,1,Leptospirosis,0,
+Apopong,2026,2,Leptospirosis,0,
+Baluan,2026,2,Leptospirosis,0,
+Batomelong,2026,2,Leptospirosis,0,
+Buayan,2026,2,Leptospirosis,0,
+Bula,2026,2,Leptospirosis,0,
+Calumpang,2026,2,Leptospirosis,0,
+City Heights,2026,2,Leptospirosis,0,
+Conel,2026,2,Leptospirosis,0,
+Dadiangas East,2026,2,Leptospirosis,0,
+Dadiangas North,2026,2,Leptospirosis,0,
+Dadiangas South,2026,2,Leptospirosis,0,
+Dadiangas West,2026,2,Leptospirosis,0,
+Fatima,2026,2,Leptospirosis,0,
+Katangawan,2026,2,Leptospirosis,0,
+Labangal,2026,2,Leptospirosis,0,
+Lagao,2026,2,Leptospirosis,0,
+Ligaya,2026,2,Leptospirosis,0,
+Mabuhay,2026,2,Leptospirosis,0,
+Olympog,2026,2,Leptospirosis,0,
+San Isidro,2026,2,Leptospirosis,0,
+San Jose,2026,2,Leptospirosis,0,
+Siguel,2026,2,Leptospirosis,0,
+Sinawal,2026,2,Leptospirosis,0,
+Tambler,2026,2,Leptospirosis,0,
+Tinagacan,2026,2,Leptospirosis,0,
+Upper Labay,2026,2,Leptospirosis,0,
+Apopong,2026,3,Leptospirosis,0,
+Baluan,2026,3,Leptospirosis,0,
+Batomelong,2026,3,Leptospirosis,0,
+Buayan,2026,3,Leptospirosis,0,
+Bula,2026,3,Leptospirosis,0,
+Calumpang,2026,3,Leptospirosis,0,
+City Heights,2026,3,Leptospirosis,0,
+Conel,2026,3,Leptospirosis,0,
+Dadiangas East,2026,3,Leptospirosis,0,
+Dadiangas North,2026,3,Leptospirosis,0,
+Dadiangas South,2026,3,Leptospirosis,0,
+Dadiangas West,2026,3,Leptospirosis,0,
+Fatima,2026,3,Leptospirosis,0,
+Katangawan,2026,3,Leptospirosis,0,
+Labangal,2026,3,Leptospirosis,0,
+Lagao,2026,3,Leptospirosis,0,
+Ligaya,2026,3,Leptospirosis,0,
+Mabuhay,2026,3,Leptospirosis,0,
+Olympog,2026,3,Leptospirosis,0,
+San Isidro,2026,3,Leptospirosis,0,
+San Jose,2026,3,Leptospirosis,0,
+Siguel,2026,3,Leptospirosis,0,
+Sinawal,2026,3,Leptospirosis,0,
+Tambler,2026,3,Leptospirosis,0,
+Tinagacan,2026,3,Leptospirosis,0,
+Upper Labay,2026,3,Leptospirosis,0,
+Apopong,2026,4,Leptospirosis,0,
+Baluan,2026,4,Leptospirosis,0,
+Batomelong,2026,4,Leptospirosis,0,
+Buayan,2026,4,Leptospirosis,0,
+Bula,2026,4,Leptospirosis,0,
+Calumpang,2026,4,Leptospirosis,0,
+City Heights,2026,4,Leptospirosis,0,
+Conel,2026,4,Leptospirosis,0,
+Dadiangas East,2026,4,Leptospirosis,0,
+Dadiangas North,2026,4,Leptospirosis,0,
+Dadiangas South,2026,4,Leptospirosis,0,
+Dadiangas West,2026,4,Leptospirosis,0,
+Fatima,2026,4,Leptospirosis,0,
+Katangawan,2026,4,Leptospirosis,0,
+Labangal,2026,4,Leptospirosis,0,
+Lagao,2026,4,Leptospirosis,0,
+Ligaya,2026,4,Leptospirosis,0,
+Mabuhay,2026,4,Leptospirosis,0,
+Olympog,2026,4,Leptospirosis,0,
+San Isidro,2026,4,Leptospirosis,0,
+San Jose,2026,4,Leptospirosis,0,
+Siguel,2026,4,Leptospirosis,0,
+Sinawal,2026,4,Leptospirosis,0,
+Tambler,2026,4,Leptospirosis,0,
+Tinagacan,2026,4,Leptospirosis,0,
+Upper Labay,2026,4,Leptospirosis,0,
+Apopong,2026,5,Leptospirosis,0,
+Baluan,2026,5,Leptospirosis,0,
+Batomelong,2026,5,Leptospirosis,0,
+Buayan,2026,5,Leptospirosis,0,
+Bula,2026,5,Leptospirosis,0,
+Calumpang,2026,5,Leptospirosis,0,
+City Heights,2026,5,Leptospirosis,0,
+Conel,2026,5,Leptospirosis,0,
+Dadiangas East,2026,5,Leptospirosis,0,
+Dadiangas North,2026,5,Leptospirosis,0,
+Dadiangas South,2026,5,Leptospirosis,0,
+Dadiangas West,2026,5,Leptospirosis,0,
+Fatima,2026,5,Leptospirosis,0,
+Katangawan,2026,5,Leptospirosis,0,
+Labangal,2026,5,Leptospirosis,0,
+Lagao,2026,5,Leptospirosis,0,
+Ligaya,2026,5,Leptospirosis,0,
+Mabuhay,2026,5,Leptospirosis,0,
+Olympog,2026,5,Leptospirosis,0,
+San Isidro,2026,5,Leptospirosis,0,
+San Jose,2026,5,Leptospirosis,0,
+Siguel,2026,5,Leptospirosis,0,
+Sinawal,2026,5,Leptospirosis,0,
+Tambler,2026,5,Leptospirosis,0,
+Tinagacan,2026,5,Leptospirosis,0,
+Upper Labay,2026,5,Leptospirosis,0,
+Apopong,2026,6,Leptospirosis,0,
+Baluan,2026,6,Leptospirosis,0,
+Batomelong,2026,6,Leptospirosis,0,
+Buayan,2026,6,Leptospirosis,0,
+Bula,2026,6,Leptospirosis,0,
+Calumpang,2026,6,Leptospirosis,1,
+City Heights,2026,6,Leptospirosis,0,
+Conel,2026,6,Leptospirosis,0,
+Dadiangas East,2026,6,Leptospirosis,0,
+Dadiangas North,2026,6,Leptospirosis,0,
+Dadiangas South,2026,6,Leptospirosis,0,
+Dadiangas West,2026,6,Leptospirosis,0,
+Fatima,2026,6,Leptospirosis,0,
+Katangawan,2026,6,Leptospirosis,0,
+Labangal,2026,6,Leptospirosis,0,
+Lagao,2026,6,Leptospirosis,0,
+Ligaya,2026,6,Leptospirosis,0,
+Mabuhay,2026,6,Leptospirosis,0,
+Olympog,2026,6,Leptospirosis,0,
+San Isidro,2026,6,Leptospirosis,0,
+San Jose,2026,6,Leptospirosis,0,
+Siguel,2026,6,Leptospirosis,0,
+Sinawal,2026,6,Leptospirosis,0,
+Tambler,2026,6,Leptospirosis,1,
+Tinagacan,2026,6,Leptospirosis,0,
+Upper Labay,2026,6,Leptospirosis,0,
+Apopong,2026,7,Leptospirosis,0,
+Baluan,2026,7,Leptospirosis,0,
+Batomelong,2026,7,Leptospirosis,0,
+Buayan,2026,7,Leptospirosis,0,
+Bula,2026,7,Leptospirosis,0,
+Calumpang,2026,7,Leptospirosis,0,
+City Heights,2026,7,Leptospirosis,0,
+Conel,2026,7,Leptospirosis,0,
+Dadiangas East,2026,7,Leptospirosis,0,
+Dadiangas North,2026,7,Leptospirosis,0,
+Dadiangas South,2026,7,Leptospirosis,0,
+Dadiangas West,2026,7,Leptospirosis,0,
+Fatima,2026,7,Leptospirosis,0,
+Katangawan,2026,7,Leptospirosis,0,
+Labangal,2026,7,Leptospirosis,0,
+Lagao,2026,7,Leptospirosis,0,
+Ligaya,2026,7,Leptospirosis,1,
+Mabuhay,2026,7,Leptospirosis,0,
+Olympog,2026,7,Leptospirosis,0,
+San Isidro,2026,7,Leptospirosis,0,
+San Jose,2026,7,Leptospirosis,0,
+Siguel,2026,7,Leptospirosis,0,
+Sinawal,2026,7,Leptospirosis,0,
+Tambler,2026,7,Leptospirosis,0,
+Tinagacan,2026,7,Leptospirosis,0,
+Upper Labay,2026,7,Leptospirosis,0,
+Apopong,2026,8,Leptospirosis,0,
+Baluan,2026,8,Leptospirosis,1,
+Batomelong,2026,8,Leptospirosis,0,
+Buayan,2026,8,Leptospirosis,0,
+Bula,2026,8,Leptospirosis,0,
+Calumpang,2026,8,Leptospirosis,0,
+City Heights,2026,8,Leptospirosis,0,
+Conel,2026,8,Leptospirosis,0,
+Dadiangas East,2026,8,Leptospirosis,0,
+Dadiangas North,2026,8,Leptospirosis,0,
+Dadiangas South,2026,8,Leptospirosis,0,
+Dadiangas West,2026,8,Leptospirosis,0,
+Fatima,2026,8,Leptospirosis,0,
+Katangawan,2026,8,Leptospirosis,0,
+Labangal,2026,8,Leptospirosis,1,
+Lagao,2026,8,Leptospirosis,0,
+Ligaya,2026,8,Leptospirosis,0,
+Mabuhay,2026,8,Leptospirosis,0,
+Olympog,2026,8,Leptospirosis,0,
+San Isidro,2026,8,Leptospirosis,1,
+San Jose,2026,8,Leptospirosis,0,
+Siguel,2026,8,Leptospirosis,0,
+Sinawal,2026,8,Leptospirosis,0,
+Tambler,2026,8,Leptospirosis,0,
+Tinagacan,2026,8,Leptospirosis,0,
+Upper Labay,2026,8,Leptospirosis,0,
+Apopong,2026,9,Leptospirosis,0,
+Baluan,2026,9,Leptospirosis,0,
+Batomelong,2026,9,Leptospirosis,0,
+Buayan,2026,9,Leptospirosis,0,
+Bula,2026,9,Leptospirosis,0,
+Calumpang,2026,9,Leptospirosis,0,
+City Heights,2026,9,Leptospirosis,0,
+Conel,2026,9,Leptospirosis,0,
+Dadiangas East,2026,9,Leptospirosis,0,
+Dadiangas North,2026,9,Leptospirosis,0,
+Dadiangas South,2026,9,Leptospirosis,0,
+Dadiangas West,2026,9,Leptospirosis,0,
+Fatima,2026,9,Leptospirosis,0,
+Katangawan,2026,9,Leptospirosis,0,
+Labangal,2026,9,Leptospirosis,0,
+Lagao,2026,9,Leptospirosis,0,
+Ligaya,2026,9,Leptospirosis,0,
+Mabuhay,2026,9,Leptospirosis,0,
+Olympog,2026,9,Leptospirosis,0,
+San Isidro,2026,9,Leptospirosis,0,
+San Jose,2026,9,Leptospirosis,0,
+Siguel,2026,9,Leptospirosis,0,
+Sinawal,2026,9,Leptospirosis,0,
+Tambler,2026,9,Leptospirosis,1,
+Tinagacan,2026,9,Leptospirosis,0,
+Upper Labay,2026,9,Leptospirosis,0,
