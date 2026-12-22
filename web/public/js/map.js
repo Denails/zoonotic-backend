@@ -80,6 +80,12 @@
     return () => { map.off('zoomend', show); g.remove(); };
   }
   function box(cls) { const d = document.createElement('div'); d.className = cls; return d; }
+  function watchResize(el, map) {
+    let t;
+    const kick = () => { clearTimeout(t); t = setTimeout(() => { if (el.isConnected) map.invalidateSize(); }, 80); };
+    if (window.ResizeObserver) new ResizeObserver(kick).observe(el);
+    else window.addEventListener('resize', kick);
+  }
 
   A.mountFactories.riskmap = function () {
     const el = box('map-box');
@@ -87,6 +93,7 @@
     const L = window.L;
     const map = L.map(el, { zoomControl: true, scrollWheelZoom: false, zoomSnap: 0.25 }).setView(CENTER, 11);
     base(map);
+    watchResize(el, map);
     let layer = null, marks = L.layerGroup().addTo(map), fitted = false, unlabel = null;
     function draw() {
       const s = A.ui.risk || {}, rows = A.riskRows(s.dz || 'rabies', s.method), by = {};
@@ -117,6 +124,7 @@
     const L = window.L;
     const map = L.map(el, { scrollWheelZoom: true, zoomSnap: 0.25 }).setView(CENTER, 12);
     base(map);
+    watchResize(el, map);
     const shapes = L.geoJSON(A.GEO, { style: { color: '#5b5f7a', weight: 1, fillOpacity: 0.05 }, onEachFeature: (ft, ly) => ly.bindTooltip(A.esc(ft.properties.name), { sticky: true }) }).addTo(map);
     let mk = null;
     function setPoint(lat, lng) {

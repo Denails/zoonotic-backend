@@ -108,6 +108,7 @@
     r.innerHTML = m.sheet
       ? '<div class="sheet-wrap" data-act="__backdrop"><div class="sheet" role="dialog" aria-modal="true"><div class="grab"></div>' + m.render(m.state) + '</div></div>'
       : '<div class="overlay" data-act="__backdrop"><div class="dialog' + (m.wide ? ' wide' : '') + '" role="dialog" aria-modal="true">' + m.render(m.state) + '</div></div>';
+    try { A.enhanceTables(r); } catch (x) { /* never block a render */ }
     try { A.expandAbbr(r); } catch (x) { /* never block a render */ }
     A.mountAll(r);
     var f = r.querySelector('input:not([type=hidden]), select, textarea, button'); if (f && !A._noFocus) f.focus();
@@ -136,6 +137,45 @@
     });
   };
 
+  /* Turn multi-column data tables (4+ cols) into stacked mobile cards on <= 768px */
+  A.enhanceTables = function (root) {
+    if (!root) return;
+    Array.prototype.forEach.call(root.querySelectorAll('table.t'), function (tbl) {
+      var ths = tbl.querySelectorAll('thead tr th');
+      if (ths.length < 4) return;
+      var labels = Array.prototype.map.call(ths, function (th) {
+        return (th.textContent || '').replace(/\s+/g, ' ').trim();
+      });
+      tbl.classList.add('m-cards');
+      var wrap = tbl.closest('.table-wrap');
+      if (wrap) wrap.classList.add('has-m-cards');
+      Array.prototype.forEach.call(tbl.querySelectorAll('tbody tr'), function (tr) {
+        var tds = tr.children;
+        if (tds.length === 1 && tds[0].hasAttribute('colspan')) {
+          tr.classList.add('m-span-row');
+          return;
+        }
+        if (tds.length !== labels.length) return;
+        Array.prototype.forEach.call(tds, function (td, idx) {
+          var lbl = labels[idx] || '';
+          td.setAttribute('data-label', lbl);
+          if (idx === 0) {
+            td.classList.add('m-card-head');
+            return;
+          }
+          var isAction = !!td.querySelector('.row-actions') || /^actions?$/i.test(lbl);
+          var isField = !isAction && !!td.querySelector('.inp, .switch');
+          if (isAction) td.classList.add('m-card-actions');
+          else if (isField) td.classList.add('m-card-field');
+          var val = document.createElement('div');
+          val.className = 'm-val';
+          while (td.firstChild) val.appendChild(td.firstChild);
+          td.appendChild(val);
+        });
+      });
+    });
+  };
+
 
   /* ---------- abbreviations ----------
      The first time an abbreviation shows on a screen it is written in full, e.g. "PEP (Post-Exposure Prophylaxis)".
@@ -152,7 +192,7 @@
   };
   var ABBR_KEYS = Object.keys(A.ABBR).sort(function (a, b) { return b.length - a.length; });
   var ABBR_RE = new RegExp('(^|[^A-Za-z0-9-])(' + ABBR_KEYS.map(function (k) { return k.replace(/[-]/g, '\\-'); }).join('|') + ')(?![A-Za-z0-9-])', 'g');
-  var ABBR_SKIP = 'script,style,textarea,select,option,button,abbr,.b,.nav,.sb-head,.topbar,svg,.chip,.dchip,.leaflet-container,.body3d,.no-abbr,.demo-list';
+  var ABBR_SKIP = 'script,style,textarea,select,option,button,abbr,th,table.t td,.b,.nav,.sb-head,.topbar,svg,.chip,.dchip,.leaflet-container,.body3d,.no-abbr,.demo-list';
   A.expandAbbr = function (root) {
     if (!root || !document.createTreeWalker) return;
     var seen = {}, nodes = [], w = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null), n;
@@ -225,7 +265,7 @@
   function sidebar(active) {
     var u = A.user, nav = A.NAV[u.role], badges = A.navBadges();
     var sub = u.role === 'admin' ? 'City Health Office' : (u.role === 'coadmin' ? 'Owner · ' : 'Nurse · ') + A.center(u.centerId).name;
-    return '<aside class="sidebar" aria-label="Main menu"><div class="sb-head">' + A.avatar + '<p class="sb-role">' + e(A.ROLE_NAMES[u.role].toUpperCase()) + '</p><p class="sb-sub">' + e(u.name) + '<br>' + e(sub) + '</p></div>' +
+    return '<aside class="sidebar" aria-label="Main menu"><button type="button" class="sb-close" data-act="__menu_close" aria-label="Close menu">&times;</button><div class="sb-head">' + A.avatar + '<p class="sb-role">' + e(A.ROLE_NAMES[u.role].toUpperCase()) + '</p><p class="sb-sub">' + e(u.name) + '<br>' + e(sub) + '</p></div>' +
       '<nav class="nav">' + nav.map(function (n) {
         return '<a href="' + n[2] + '"' + (n[0] === active ? ' class="on" aria-current="page"' : '') + '>' + A.icon(A.ICONS[n[0]]) + '<span class="lbl">' + e(n[1]) + '</span>' + (badges[n[0]] ? '<span class="pill">' + badges[n[0]] + '</span>' : '') + '</a>';
       }).join('') + '</nav><button type="button" class="logout" data-act="__logout">' + A.icon(A.ICONS.logout) + 'Log out</button></aside>';
@@ -253,9 +293,13 @@
     else if (A.live && p.connected === 'partial' && !p._loading) html = '<p class="note sample-note">' + e(p.connectedNote || 'Parts of this screen still use sample data.') + '</p>' + html;
     if (p.layout === 'staff') {
       var open = root.firstElementChild && root.firstElementChild.classList.contains('menu-open');
-      html = '<div class="layout' + (open ? ' menu-open' : '') + '"><div class="topbar"><button type="button" data-act="__menu" aria-label="Open menu">' + A.icon(A.ICONS.menu, 24) + '</button><strong>' + e(p.title || '') + '</strong></div>' + sidebar(p.nav) + '<main class="main" id="main">' + html + '</main></div>';
+      html = '<div class="layout' + (open ? ' menu-open' : '') + '"><div class="topbar"><button type="button" data-act="__menu" aria-label="Open menu" aria-expanded="' + (open ? 'true' : 'false') + '">' + A.icon(A.ICONS.menu, 22) + '</button><strong>' + e(p.title || '') + '</strong><span class="topbar-role">' + e(A.ROLE_NAMES[A.user.role] || '') + '</span></div><div class="nav-backdrop" data-act="__menu_close" aria-hidden="true"></div>' + sidebar(p.nav) + '<main class="main" id="main">' + html + '</main></div>';
+      document.body.classList.toggle('menu-lock', !!open);
+    } else {
+      document.body.classList.remove('menu-lock');
     }
     root.innerHTML = html;
+    try { A.enhanceTables(root.querySelector('#main') || root); } catch (x) { /* never block a render */ }
     try { A.expandAbbr(root.querySelector('#main') || root); } catch (x) { /* never block a render */ }
     A.mountAll(root);
     document.title = (p.title ? p.title + ' · ' : '') + 'Zoonotic Disease Risk System';
@@ -272,6 +316,8 @@
     if (A.user && (path === '/login' || path === '/' || !page)) { location.hash = A.home(); return; }
     if (page && page.roles && page.roles.indexOf(A.user.role) < 0) { location.hash = A.home(); return; }
     A.closeModal();
+    var lay = A.$('.layout'); if (lay) lay.classList.remove('menu-open');
+    document.body.classList.remove('menu-lock');
     A.page = page;
     if (page.enter) page.enter();
     if (A.live && page.load) A.reload(true); else A.render();
@@ -304,7 +350,17 @@
     __reload: function () { A.reload(true); },
     __close: function () { A.closeModal(); },
     __backdrop: function (d, el, ev) { if (ev.target === el) A.closeModal(); },
-    __menu: function () { var l = A.$('.layout'); if (l) l.classList.toggle('menu-open'); }
+    __menu: function () {
+      var l = A.$('.layout'); if (!l) return;
+      var open = l.classList.toggle('menu-open');
+      document.body.classList.toggle('menu-lock', open);
+      var b = A.$('.topbar button[data-act="__menu"]'); if (b) b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    },
+    __menu_close: function () {
+      var l = A.$('.layout'); if (l) l.classList.remove('menu-open');
+      document.body.classList.remove('menu-lock');
+      var b = A.$('.topbar button[data-act="__menu"]'); if (b) b.setAttribute('aria-expanded', 'false');
+    }
   };
   document.addEventListener('click', function (ev) {
     var el = ev.target.closest('[data-act]'); if (!el) return;
@@ -325,7 +381,11 @@
     var el = ev.target.closest('[data-input]'); if (!el) return;
     var fn = handler(el.dataset.input); if (fn) fn(el.value, el.dataset, el);
   });
-  document.addEventListener('keydown', function (ev) { if (ev.key === 'Escape' && A.modalState) A.closeModal(); });
+  document.addEventListener('keydown', function (ev) {
+    if (ev.key !== 'Escape') return;
+    if (A.modalState) A.closeModal();
+    else if (A.$('.layout.menu-open')) A.globalActs.__menu_close();
+  });
 
   /* ---------- drag and drop (data-drag items, data-drop zones, page action __drop) ----------
      Click or Enter works too: pick an item, then pick a zone. */

@@ -60,7 +60,7 @@ def evaluate(fitted):
     proba = predict_proba(m, X[test])
     pred = proba.argmax(1)
     y = Y[test]
-    pr, rc, f1, sup = precision_recall_fscore_support(y, pred, labels=[0, 1, 2], zero_division=0)
+    pr, rc, f1, sup = precision_recall_fscore_support(y, pred, labels=[0, 1, 2], average=None, zero_division=0)
     present = sup > 0
     auc = _auc(y == 2, proba[:, 2])
     per_class = {c: dict(precision=float(pr[i]), recall=float(rc[i]), f1=float(f1[i]), support=int(sup[i]),

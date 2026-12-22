@@ -579,7 +579,7 @@
         if (s.tried && tot) err = tot + ' required field' + (tot > 1 ? 's are' : ' is') + ' missing. Sections marked in orange need attention.';
       }
       return A.pageHead(s.editId ? 'Edit case ' + s.editId : 'New case', 'Each disease has its own form, based on the DOH case investigation forms and the Animal Bite Clerking Sheet. Questions open one part at a time so nothing is skipped.') +
-        '<div class="card" style="flex-direction:row;flex-wrap:wrap;align-items:flex-end;gap:16px"><label class="field" for="ncp" style="min-width:280px;flex:1"><span>Patient *</span><select class="inp" id="ncp" data-change="patient"' + (s.editId ? ' disabled' : '') + '>' +
+        '<div class="card" style="flex-direction:row;flex-wrap:wrap;align-items:flex-end;gap:16px"><label class="field field-sm-full" for="ncp"><span>Patient *</span><select class="inp" id="ncp" data-change="patient"' + (s.editId ? ' disabled' : '') + '>' +
         pats.map(x => '<option value="' + x.id + '"' + (x.id === s.pid ? ' selected' : '') + '>' + e(x.id + ' · ' + x.first + ' ' + x.last) + '</option>').join('') + '</select></label>' +
         (p ? '<div class="small muted" style="padding-bottom:12px">' + A.age(p.dob) + ' / ' + e(p.sex) + ' · ' + e(A.addrText(p)) + ' · ' + e(p.weight ? p.weight + ' kg' : 'no weight') + ' · ' + e(p.temp ? p.temp + ' °C' : 'no temperature') + (p.guardian ? ' · guardian ' + e(p.guardian.name) + ' (' + e(p.guardian.rel || '') + ')' : '') + '</div>' : '') +
         '<a class="btn btn-ghost" href="#/s/patients?walkin=1">Patient not listed? Register</a></div>' +

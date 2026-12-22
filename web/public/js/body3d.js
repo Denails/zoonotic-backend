@@ -77,7 +77,9 @@
       renderer.render(scene, camera);
     }
     function size(ph) {
-      w = Math.max(240, Math.min(520, (ph && ph.clientWidth) || canvasBox.clientWidth || 320)); h = 420;
+      const cw = (ph && ph.clientWidth) || canvasBox.clientWidth || 300;
+      w = Math.max(200, Math.min(520, cw));
+      h = Math.round(Math.min(420, Math.max(280, w * 1.15)));
       renderer.setSize(w, h); camera.aspect = w / h; camera.updateProjectionMatrix();
     }
     function pick(ev) {
@@ -113,6 +115,9 @@
       const b = ev.target.closest('[data-view]'); if (!b) return;
       rotY = [0, PI, -PI / 2, PI / 2][+b.dataset.view]; rotX = 0; paint();
     });
+    const onResize = () => { if (canvasBox.clientWidth > 0) { size(); paint(); } };
+    if (window.ResizeObserver) new ResizeObserver(onResize).observe(canvasBox);
+    else window.addEventListener('resize', onResize);
     wrap._onMount = ph => { size(ph); paint(); };
     return wrap;
   };

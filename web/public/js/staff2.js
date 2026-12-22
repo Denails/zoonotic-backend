@@ -22,8 +22,8 @@
   };
   A.pager = (total, page, per) => {
     const pages = Math.max(1, Math.ceil(total / per));
-    return '<div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><span class="small muted">' + (total ? (page * per + 1) + ' to ' + Math.min(total, (page + 1) * per) + ' of ' + total : 'No records') + '</span><div class="row-actions">' +
-      '<button class="btn btn-ghost btn-sm" data-act="page" data-p="' + (page - 1) + '"' + (page <= 0 ? ' disabled' : '') + '>Previous</button><span class="small">Page ' + (page + 1) + ' of ' + pages + '</span>' +
+    return '<div class="pager"><span class="pager-info small muted">' + (total ? (page * per + 1) + '–' + Math.min(total, (page + 1) * per) + ' of ' + total : 'No records') + '</span><div class="pager-ctrl">' +
+      '<button class="btn btn-ghost btn-sm" data-act="page" data-p="' + (page - 1) + '"' + (page <= 0 ? ' disabled' : '') + '>Previous</button><span class="pager-page small">Page ' + (page + 1) + ' of ' + pages + '</span>' +
       '<button class="btn btn-ghost btn-sm" data-act="page" data-p="' + (page + 1) + '"' + (page >= pages - 1 ? ' disabled' : '') + '>Next</button></div></div>';
   };
   const kv = (k, v) => '<div class="kv"><span>' + e(k) + '</span><span>' + (v === undefined || v === '' || v === null ? '—' : e(Array.isArray(v) ? v.join(', ') : v)) + '</span></div>';
